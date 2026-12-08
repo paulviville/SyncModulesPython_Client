@@ -1,129 +1,37 @@
-import asyncio
-import websockets
-import uuid
-import json
+"""
+Tests SyncModulesPython with several registries in one client, see README.md.
+"""
 
-from SyncModulesPython.Core.ModuleCore import ModuleCore
+import argparse
+import sys
 
-from SyncModulesPython.Core.ModulesRegistry import ModulesRegistry
-
-
-# registry.onCommand("ADD_MODULE", {"type":"ModuleCore", "UUID":str(uuid.uuid4())})
-
-# def onModuleMessage ( payload ):
-# 	moduleUUID = uuid.UUID(payload[ "moduleUUID" ])
-# 	module = registry.getModule( moduleUUID )
-# 	print( moduleUUID, module )
-# 	if module is not None:
-# 		module.input( payload )
-
-class ClientNetwork:
-	def __init__( self ):
-		print( "ClientNetwork - __init__" )
-		self.websocket = None
-
-	async def run( self ):
-		while True:
-			await self.listen
-
-	async def connect ( self, url="ws://localhost", port="3000" ):
-		print( f'{url}:{port}')
-		self.websocket = await websockets.connect( f'{url}:{port}' )
-
-	async def send ( self, message: str ):
-		await self.websocket.send( message )
-
-	def sendFn ( self, message ):
-		asyncio.create_task( self.send(message) )
-
-	async def receive ( self ):
-		return await self.websocket.recv( )
-
-	def onMessage ( self, message ):
-		print(f'received: { message }')
-		messageData = json.loads( message )
-		scope = messageData[ "scope" ]
-		payload = messageData[ "payload" ]
-		match scope:
-			case "SYSTEM":
-				print("system message")
-			case "MODULE":
-				self.onModuleMessage( payload )
-
-	async def listen ( self ):
-		try:
-			async for message in self.websocket:
-				self.onMessage( message )
-		except websockets.ConnectionClosed:
-			print( "connection closed" )
-
-	async def disconnect ( self ):
-		if self.websocket:
-			await self.websocket.close( )
-			print( "disconnected" )
-
-	def setCallbacks ( self, onModuleMessage ):
-		self.onModuleMessage = onModuleMessage
-
-# await clientNetwork.connect()
-UUID = uuid.uuid4( )
-
-async def main( ):
-	clientNetwork = ClientNetwork( )
-		
-	def outputFn ( payload ):
-		message = {
-			"scope": "MODULE",
-			"senderUUID": str(UUID),
-			"payload": payload
-		}
-		print( message )
-		clientNetwork.sendFn( json.dumps( message ) )
-
-	registry = ModulesRegistry( outputFn )
-
-	def onModuleMessage ( payload ):
-		moduleUUID = uuid.UUID(payload[ "moduleUUID" ])
-		module = registry.getModule( moduleUUID )
-		if module is not None:
-			module.input( payload )
-
-	clientNetwork.setCallbacks( onModuleMessage )
+from Tester.LocalPeers import LocalPeers
+from Tester.ModulesTester import ModulesTester
 
 
-	await clientNetwork.connect( )
-	asyncio.create_task( clientNetwork.listen( ) )
-	# asyncio.run(clientNetwork.run())
-	print( uuid.UUID(int=0))
+def main ( ) -> int:
+	"""
+	:return: exit code, 0 if every type passed
+	"""
+	parser = argparse.ArgumentParser( description=__doc__ )
+	parser.add_argument( "--live", action="store_true", help="through a running SyncModules_Server, in memory otherwise" )
+	parser.add_argument( "--url", default="ws://localhost", help="server address, without port" )
+	parser.add_argument( "--port", type=int, default=3000 )
+	parser.add_argument( "--filter", default="", help="only the types containing this text" )
+	args = parser.parse_args( )
 
-	message = {
-		"UUID": str( UUID )
-	}
-	clientNetwork.sendFn( json.dumps( message ) )
-	# await clientNetwork.send( json.dumps( message ) )
-	await asyncio.sleep(0.5)
-	
-	message = {
-		"scope": "SYSTEM",
-		"senderUUID": str( UUID ),
-		"payload": {
-			"command": "INSTANCE_JOIN",
-			"data": {
-				"instanceUUID": str( uuid.UUID(int=0)),
-				"userUUID": str( UUID )
-			}
-		}
-	}
-	clientNetwork.sendFn( json.dumps( message ) )
-	await asyncio.sleep(0.5)
+	createPeers = LocalPeers
+	if args.live:
+		### imported here: needs websockets, the local mode does not
+		from Tester.LivePeers import LivePeers
+		createPeers = lambda: LivePeers( args.url, args.port )
 
-	# scalar = registry.addModule( "Vector3Module", uuid.UUID(int=1), True)
-	# await asyncio.sleep(0.5)
-	# scalar.updateVector( [1, 1, 2], True )
-	# await asyncio.sleep(0.5)
-	# registry.removeModule( uuid.UUID(int=1), True )
-	
-	while True:
-		await asyncio.sleep(1)
+	try:
+		return 0 if ModulesTester( createPeers ).run( args.filter ) else 1
+	except ConnectionError as error:
+		print( error )
+		return 1
 
-asyncio.run( main( ) )
+
+if __name__ == "__main__":
+	sys.exit( main( ) )
