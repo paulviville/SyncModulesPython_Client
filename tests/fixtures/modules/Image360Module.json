@@ -1,0 +1,168 @@
+{
+	"formatVersion": 1,
+	"name": "Image360Module",
+	"type": "Image360Module",
+	"moduleUUID": "00000000-0000-4000-8000-548822850590",
+	"extraModules": [],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "Image360Module",
+					"UUID": "00000000-0000-4000-8000-548822850590"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "setImage",
+			"call": "setImage",
+			"args": [
+				"data:image/png;base64,BBBB",
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-548822850590",
+					"command": "SET_IMAGE",
+					"data": {
+						"image": "data:image/png;base64,BBBB"
+					}
+				}
+			],
+			"state": {
+				"label": "Image360Module",
+				"lock": false,
+				"transform": {
+					"translation": [
+						0,
+						0,
+						0
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"children": [],
+				"image": "data:image/png;base64,BBBB"
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-548822850590",
+				"command": "SET_STATE",
+				"data": {
+					"label": "Image360Module",
+					"lock": false,
+					"transform": {
+						"translation": [
+							0,
+							0,
+							0
+						],
+						"rotation": [
+							0,
+							0,
+							0,
+							1
+						],
+						"scale": [
+							1,
+							1,
+							1
+						]
+					},
+					"children": [],
+					"image": "data:image/png;base64,BBBB"
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-548822850590",
+				"command": "REMOVE_CHILDREN",
+				"data": {
+					"children": []
+				}
+			},
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-548822850590"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "Image360Module",
+			"lock": false,
+			"transform": {
+				"translation": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0,
+					1
+				],
+				"scale": [
+					1,
+					1,
+					1
+				]
+			},
+			"children": [],
+			"image": "data:image/png;base64,BBBB"
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "Image360Module",
+			"lock": false,
+			"transform": {
+				"translation": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0,
+					1
+				],
+				"scale": [
+					1,
+					1,
+					1
+				]
+			},
+			"children": [],
+			"image": "data:image/png;base64,BBBB"
+		},
+		"sends": []
+	}
+}

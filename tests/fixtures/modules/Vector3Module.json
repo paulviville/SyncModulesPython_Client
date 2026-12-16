@@ -1,0 +1,109 @@
+{
+	"formatVersion": 1,
+	"name": "Vector3Module",
+	"type": "Vector3Module",
+	"moduleUUID": "00000000-0000-4000-8000-623849807292",
+	"extraModules": [],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "Vector3Module",
+					"UUID": "00000000-0000-4000-8000-623849807292"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "updateVector",
+			"call": "updateVector",
+			"args": [
+				[
+					1,
+					2,
+					3
+				],
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-623849807292",
+					"command": "UPDATE_VECTOR",
+					"data": {
+						"vector": [
+							1,
+							2,
+							3
+						]
+					}
+				}
+			],
+			"state": {
+				"label": "Vector3Module",
+				"lock": false,
+				"vector": [
+					1,
+					2,
+					3
+				]
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-623849807292",
+				"command": "SET_STATE",
+				"data": {
+					"label": "Vector3Module",
+					"lock": false,
+					"vector": [
+						1,
+						2,
+						3
+					]
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-623849807292"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "Vector3Module",
+			"lock": false,
+			"vector": [
+				1,
+				2,
+				3
+			]
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "Vector3Module",
+			"lock": false,
+			"vector": [
+				1,
+				2,
+				3
+			]
+		},
+		"sends": []
+	}
+}

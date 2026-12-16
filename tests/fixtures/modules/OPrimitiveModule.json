@@ -1,0 +1,249 @@
+{
+	"formatVersion": 1,
+	"name": "OPrimitiveModule",
+	"type": "OPrimitiveModule",
+	"moduleUUID": "00000000-0000-4000-8000-440433739236",
+	"extraModules": [],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "OPrimitiveModule",
+					"UUID": "00000000-0000-4000-8000-440433739236"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "setPrimitive",
+			"call": "setPrimitive",
+			"args": [
+				"Cube",
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-440433739236",
+					"command": "SET_PRIMITIVE",
+					"data": {
+						"primitive": "Cube"
+					}
+				}
+			],
+			"state": {
+				"label": "OPrimitiveModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						0,
+						0,
+						0
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"children": [],
+				"primitive": "Cube",
+				"color": [
+					1,
+					1,
+					1,
+					1
+				]
+			}
+		},
+		{
+			"name": "setColor",
+			"call": "setColor",
+			"args": [
+				[
+					1,
+					0,
+					0,
+					1
+				],
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-440433739236",
+					"command": "SET_COLOR",
+					"data": {
+						"color": [
+							1,
+							0,
+							0,
+							1
+						]
+					}
+				}
+			],
+			"state": {
+				"label": "OPrimitiveModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						0,
+						0,
+						0
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"children": [],
+				"primitive": "Cube",
+				"color": [
+					1,
+					0,
+					0,
+					1
+				]
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-440433739236",
+				"command": "SET_STATE",
+				"data": {
+					"label": "OPrimitiveModule",
+					"lock": false,
+					"transform": {
+						"translation": [
+							0,
+							0,
+							0
+						],
+						"rotation": [
+							0,
+							0,
+							0,
+							1
+						],
+						"scale": [
+							1,
+							1,
+							1
+						]
+					},
+					"children": [],
+					"primitive": "Cube",
+					"color": [
+						1,
+						0,
+						0,
+						1
+					]
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-440433739236",
+				"command": "REMOVE_CHILDREN",
+				"data": {
+					"children": []
+				}
+			},
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-440433739236"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "OPrimitiveModule",
+			"lock": false,
+			"transform": {
+				"translation": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0,
+					1
+				],
+				"scale": [
+					1,
+					1,
+					1
+				]
+			},
+			"children": [],
+			"primitive": "Cube",
+			"color": [
+				1,
+				0,
+				0,
+				1
+			]
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "OPrimitiveModule",
+			"lock": false,
+			"transform": {
+				"translation": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0,
+					1
+				],
+				"scale": [
+					1,
+					1,
+					1
+				]
+			},
+			"children": [],
+			"primitive": "Cube",
+			"color": [
+				1,
+				0,
+				0,
+				1
+			]
+		},
+		"sends": []
+	}
+}

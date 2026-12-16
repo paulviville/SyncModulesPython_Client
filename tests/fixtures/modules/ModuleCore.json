@@ -1,0 +1,81 @@
+{
+	"formatVersion": 1,
+	"name": "ModuleCore",
+	"type": "ModuleCore",
+	"moduleUUID": "00000000-0000-4000-8000-380098199627",
+	"extraModules": [],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "ModuleCore",
+					"UUID": "00000000-0000-4000-8000-380098199627"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "setLabel",
+			"call": "setLabel",
+			"args": [
+				"core label",
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-380098199627",
+					"command": "SET_LABEL",
+					"data": {
+						"label": "core label"
+					}
+				}
+			],
+			"state": {
+				"label": "core label",
+				"lock": false
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-380098199627",
+				"command": "SET_STATE",
+				"data": {
+					"label": "core label",
+					"lock": false
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-380098199627"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "core label",
+			"lock": false
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "core label",
+			"lock": false
+		},
+		"sends": []
+	}
+}

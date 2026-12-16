@@ -7,8 +7,18 @@ Each step is ( name, function( module, registry ) ). The steps are run by each r
 from SyncModulesPython import ModuleCore, ModulesRegistry, newUUID
 
 MATRIX = [ 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 1, 2, 3, 1 ]
-DISPLAY_UUID = newUUID( )
+CAMERA_UUID = newUUID( )
+NODE_UUIDS = [ newUUID( ), newUUID( ) ]
 AUDIO = { "name": "a.mp3", "type": "audio/mpeg", "data": "data:audio/mpeg;base64,AAAA", "duration": 10 }
+
+
+POINTS = [
+	( "addPoints", lambda m, r: m.addPoints( [ { "UUID": "p0", "position": [ 1, 2, 3 ] }, { "UUID": "p1", "position": [ 4, 5, 6 ] } ], True ) ),
+	( "updatePoints", lambda m, r: m.updatePoints( [ { "UUID": "p0", "position": [ 7, 8, 9 ] } ], True ) ),
+	( "removePoints", lambda m, r: m.removePoints( [ { "UUID": "p1" } ], True ) ),
+	( "clear", lambda m, r: m.clear( True ) ),
+	( "addPoints again", lambda m, r: m.addPoints( [ { "UUID": "p2", "position": [ 0, 1, 0 ] } ], True ) ),
+]
 
 
 def addObjects ( module: ModuleCore, registry: ModulesRegistry ) -> None:
@@ -37,6 +47,9 @@ SCENARIOS = {
 	"ModuleCore": [
 		( "setLabel", lambda m, r: m.setLabel( "label é", True ) ),
 		( "setLock", lambda m, r: m.setLock( True, True ) ),
+		( "addTag a", lambda m, r: m.addTag( "a", True ) ),
+		( "addTag b", lambda m, r: m.addTag( "b", True ) ),
+		( "removeTag a", lambda m, r: m.removeTag( "a", True ) ),
 	],
 	"ScalarModule": [
 		( "updateValue", lambda m, r: m.updateValue( 3.5, True ) ),
@@ -80,9 +93,44 @@ SCENARIOS = {
 		( "updateCamera fov", lambda m, r: m.updateCamera( { "fov": 70 }, True ) ),
 	],
 	"DisplaysModule": [
-		( "addDisplay", lambda m, r: m.addDisplay( { "UUID": DISPLAY_UUID, "corners": [ [ 0, 0, 0 ], [ 1, 0, 0 ], [ 0, 1, 0 ], [ 1, 1, 0 ] ] }, True ) ),
-		( "setMatrices view", lambda m, r: m.setMatrices( { "UUID": DISPLAY_UUID, "view": MATRIX }, True ) ),
-		( "setMatrices projection", lambda m, r: m.setMatrices( { "UUID": DISPLAY_UUID, "projection": MATRIX }, True ) ),
+		( "add camera", lambda m, r: r.addModule( "OCameraModule", CAMERA_UUID, True ) ),
+		( "setId", lambda m, r: m.setId( "wall", True ) ),
+		( "setGeometries", lambda m, r: m.setGeometries( [ { "label": "left", "corners": [ [ 0, 0, 0 ], [ 1, 0, 0 ], [ 0, 1, 0 ], [ 1, 1, 0 ] ] } ], True ) ),
+		( "setEye", lambda m, r: m.setEye( [ 0.5, 0.5, 2 ], True ) ),
+		( "attachCamera", lambda m, r: m.attachCamera( 0, CAMERA_UUID, True ) ),
+		( "computeMatrices", lambda m, r: m.computeMatrices( True ) ),
+		( "detachCamera", lambda m, r: m.detachCamera( 0, True ) ),
+	],
+	"OCameraModule": [
+		( "updateCamera", lambda m, r: m.updateCamera( { "fov": 60, "near": 0.5, "far": 100 }, True ) ),
+		( "updateMatrix view", lambda m, r: m.updateMatrix( { "view": MATRIX }, True ) ),
+		( "updateMatrix projection", lambda m, r: m.updateMatrix( { "projection": MATRIX }, True ) ),
+	],
+	"PrimitiveModule": [
+		( "updatePrimitive", lambda m, r: m.updatePrimitive( m.primitiveTypes.Cube, True ) ),
+		( "updateColor", lambda m, r: m.updateColor( [ 1, 0, 0.5, 1 ], True ) ),
+	],
+	"FileModule": [
+		( "updateFile", lambda m, r: m.updateFile( { "name": "a.txt", "type": "text/plain", "data": "data:text/plain;base64,AAAA" }, True ) ),
+	],
+	"SkeletonModule": [
+		( "setBones", lambda m, r: m.setBones( [ { "UUID": "root" }, { "UUID": "arm", "parent": "root" } ], True ) ),
+		( "setTransforms", lambda m, r: m.setTransforms( [ { "UUID": "arm", "transform": { "translation": [ 0, 1, 0 ] } } ], True ) ),
+	],
+	"PointsModule": POINTS,
+	"BezierCurveModule": POINTS,
+	### legacy late join defects, as in JS: SET_STATE only adds points ( removed grid points come back ),
+	### and SET_NODES resets the node locks: the scenarios avoid them
+	"BezierPatchModule": [
+		( "updatePoints", lambda m, r: m.updatePoints( [ { "UUID": 5, "position": [ 0, 0, 1 ] } ], True ) ),
+		*POINTS[ :1 ],
+	],
+	"GLTFModule": [
+		( "updateFile", lambda m, r: m.updateFile( { "name": "a.glb", "type": "model/gltf-binary", "data": "data:model/gltf-binary;base64,AAAA" }, True ) ),
+		( "setNodes", lambda m, r: m.setNodes( [ { "UUID": NODE_UUIDS[ 0 ], "children": NODE_UUIDS[ 1 : ] }, { "UUID": NODE_UUIDS[ 1 ] } ], True ) ),
+		( "updateNodes", lambda m, r: m.updateNodes( [ { "UUID": NODE_UUIDS[ 1 ], "transform": { "translation": [ 1, 2, 3 ] } } ], True ) ),
+		( "setNodesMap", lambda m, r: m.setNodesMap( [ { "nodeId": 0, "nodeUUID": NODE_UUIDS[ 0 ] }, { "nodeId": 1, "nodeUUID": NODE_UUIDS[ 1 ] } ], True ) ),
+		( "setLock", lambda m, r: m.setLock( True, True ) ),
 	],
 	"ObjectModule": [
 		( "add objects", addObjects ),

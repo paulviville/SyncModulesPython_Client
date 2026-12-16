@@ -1,0 +1,146 @@
+{
+	"formatVersion": 1,
+	"setup": {
+		"modules": [
+			{
+				"type": "ScalarModule",
+				"UUID": "00000000-0000-4000-8000-000000000990"
+			}
+		]
+	},
+	"cases": [
+		{
+			"name": "ADD_MODULE of an unknown type",
+			"payload": {
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "NotAModule",
+					"UUID": "00000000-0000-4000-8000-000000000991"
+				}
+			},
+			"threw": false,
+			"sends": 0,
+			"modules": 1,
+			"state": {
+				"label": "ScalarModule",
+				"lock": false,
+				"value": 0
+			}
+		},
+		{
+			"name": "REMOVE_MODULE of an unknown module",
+			"payload": {
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-000000000992"
+				}
+			},
+			"threw": false,
+			"sends": 0,
+			"modules": 1,
+			"state": {
+				"label": "ScalarModule",
+				"lock": false,
+				"value": 0
+			}
+		},
+		{
+			"name": "unknown registry command",
+			"payload": {
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "NOT_A_COMMAND",
+				"data": {}
+			},
+			"threw": false,
+			"sends": 0,
+			"modules": 1,
+			"state": {
+				"label": "ScalarModule",
+				"lock": false,
+				"value": 0
+			}
+		},
+		{
+			"name": "unknown module command",
+			"payload": {
+				"moduleUUID": "00000000-0000-4000-8000-000000000990",
+				"command": "NOT_A_COMMAND",
+				"data": {}
+			},
+			"threw": false,
+			"sends": 0,
+			"modules": 1,
+			"state": {
+				"label": "ScalarModule",
+				"lock": false,
+				"value": 0
+			}
+		},
+		{
+			"name": "known command without data",
+			"payload": {
+				"moduleUUID": "00000000-0000-4000-8000-000000000990",
+				"command": "UPDATE_VALUE"
+			},
+			"threw": false,
+			"sends": 0,
+			"modules": 1,
+			"state": {
+				"label": "ScalarModule",
+				"lock": false,
+				"value": 0
+			}
+		},
+		{
+			"name": "empty SET_STATE",
+			"payload": {
+				"moduleUUID": "00000000-0000-4000-8000-000000000990",
+				"command": "SET_STATE",
+				"data": {}
+			},
+			"threw": false,
+			"sends": 0,
+			"modules": 1,
+			"state": {
+				"label": "ScalarModule",
+				"lock": false,
+				"value": 0
+			}
+		},
+		{
+			"name": "ADD_TAG without data",
+			"payload": {
+				"moduleUUID": "00000000-0000-4000-8000-000000000990",
+				"command": "ADD_TAG"
+			},
+			"threw": false,
+			"sends": 0,
+			"modules": 1,
+			"state": {
+				"label": "ScalarModule",
+				"lock": false,
+				"value": 0
+			}
+		},
+		{
+			"name": "ADD_TAG with a number",
+			"payload": {
+				"moduleUUID": "00000000-0000-4000-8000-000000000990",
+				"command": "ADD_TAG",
+				"data": {
+					"tag": 5
+				}
+			},
+			"threw": false,
+			"sends": 0,
+			"modules": 1,
+			"state": {
+				"label": "ScalarModule",
+				"lock": false,
+				"value": 0
+			}
+		}
+	]
+}

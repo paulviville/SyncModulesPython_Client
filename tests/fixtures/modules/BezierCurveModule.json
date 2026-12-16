@@ -1,0 +1,187 @@
+{
+	"formatVersion": 1,
+	"name": "BezierCurveModule",
+	"type": "BezierCurveModule",
+	"moduleUUID": "00000000-0000-4000-8000-337441000380",
+	"extraModules": [],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "BezierCurveModule",
+					"UUID": "00000000-0000-4000-8000-337441000380"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "addPoints",
+			"call": "addPoints",
+			"args": [
+				[
+					{
+						"UUID": "00000000-0000-4000-8000-000000000920",
+						"position": [
+							0,
+							0,
+							0
+						]
+					},
+					{
+						"UUID": "00000000-0000-4000-8000-000000000921",
+						"position": [
+							1,
+							1,
+							0
+						]
+					}
+				],
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-337441000380",
+					"command": "ADD_POINTS",
+					"data": {
+						"points": [
+							{
+								"UUID": "00000000-0000-4000-8000-000000000920",
+								"position": [
+									0,
+									0,
+									0
+								]
+							},
+							{
+								"UUID": "00000000-0000-4000-8000-000000000921",
+								"position": [
+									1,
+									1,
+									0
+								]
+							}
+						]
+					}
+				}
+			],
+			"state": {
+				"label": "BezierCurveModule",
+				"lock": false,
+				"points": [
+					{
+						"UUID": "00000000-0000-4000-8000-000000000920",
+						"position": [
+							0,
+							0,
+							0
+						]
+					},
+					{
+						"UUID": "00000000-0000-4000-8000-000000000921",
+						"position": [
+							1,
+							1,
+							0
+						]
+					}
+				]
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-337441000380",
+				"command": "SET_STATE",
+				"data": {
+					"label": "BezierCurveModule",
+					"lock": false,
+					"points": [
+						{
+							"UUID": "00000000-0000-4000-8000-000000000920",
+							"position": [
+								0,
+								0,
+								0
+							]
+						},
+						{
+							"UUID": "00000000-0000-4000-8000-000000000921",
+							"position": [
+								1,
+								1,
+								0
+							]
+						}
+					]
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-337441000380"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "BezierCurveModule",
+			"lock": false,
+			"points": [
+				{
+					"UUID": "00000000-0000-4000-8000-000000000920",
+					"position": [
+						0,
+						0,
+						0
+					]
+				},
+				{
+					"UUID": "00000000-0000-4000-8000-000000000921",
+					"position": [
+						1,
+						1,
+						0
+					]
+				}
+			]
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "BezierCurveModule",
+			"lock": false,
+			"points": [
+				{
+					"UUID": "00000000-0000-4000-8000-000000000920",
+					"position": [
+						0,
+						0,
+						0
+					]
+				},
+				{
+					"UUID": "00000000-0000-4000-8000-000000000921",
+					"position": [
+						1,
+						1,
+						0
+					]
+				}
+			]
+		},
+		"sends": []
+	}
+}

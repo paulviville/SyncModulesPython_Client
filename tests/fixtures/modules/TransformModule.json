@@ -1,0 +1,187 @@
+{
+	"formatVersion": 1,
+	"name": "TransformModule",
+	"type": "TransformModule",
+	"moduleUUID": "00000000-0000-4000-8000-942573917400",
+	"extraModules": [],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "TransformModule",
+					"UUID": "00000000-0000-4000-8000-942573917400"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "updateTransform",
+			"call": "updateTransform",
+			"args": [
+				{
+					"translation": [
+						1,
+						2,
+						3
+					],
+					"rotation": [
+						0,
+						0,
+						0.5,
+						0.5
+					],
+					"scale": [
+						2,
+						2,
+						2
+					]
+				},
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-942573917400",
+					"command": "UPDATE_TRANSFORM",
+					"data": {
+						"transform": {
+							"translation": [
+								1,
+								2,
+								3
+							],
+							"rotation": [
+								0,
+								0,
+								0.5,
+								0.5
+							],
+							"scale": [
+								2,
+								2,
+								2
+							]
+						}
+					}
+				}
+			],
+			"state": {
+				"label": "TransformModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						1,
+						2,
+						3
+					],
+					"rotation": [
+						0,
+						0,
+						0.5,
+						0.5
+					],
+					"scale": [
+						2,
+						2,
+						2
+					]
+				}
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-942573917400",
+				"command": "SET_STATE",
+				"data": {
+					"label": "TransformModule",
+					"lock": false,
+					"transform": {
+						"translation": [
+							1,
+							2,
+							3
+						],
+						"rotation": [
+							0,
+							0,
+							0.5,
+							0.5
+						],
+						"scale": [
+							2,
+							2,
+							2
+						]
+					}
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-942573917400"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "TransformModule",
+			"lock": false,
+			"transform": {
+				"translation": [
+					1,
+					2,
+					3
+				],
+				"rotation": [
+					0,
+					0,
+					0.5,
+					0.5
+				],
+				"scale": [
+					2,
+					2,
+					2
+				]
+			}
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "TransformModule",
+			"lock": false,
+			"transform": {
+				"translation": [
+					1,
+					2,
+					3
+				],
+				"rotation": [
+					0,
+					0,
+					0.5,
+					0.5
+				],
+				"scale": [
+					2,
+					2,
+					2
+				]
+			}
+		},
+		"sends": []
+	}
+}

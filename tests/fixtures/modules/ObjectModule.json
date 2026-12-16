@@ -1,0 +1,336 @@
+{
+	"formatVersion": 1,
+	"name": "ObjectModule",
+	"type": "ObjectModule",
+	"moduleUUID": "00000000-0000-4000-8000-817893187243",
+	"extraModules": [
+		{
+			"type": "ObjectModule",
+			"UUID": "00000000-0000-4000-8000-000000000900"
+		}
+	],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "ObjectModule",
+					"UUID": "00000000-0000-4000-8000-817893187243"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "updateTransform",
+			"call": "updateTransform",
+			"args": [
+				{
+					"translation": [
+						0,
+						2,
+						0
+					]
+				},
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-817893187243",
+					"command": "UPDATE_TRANSFORM",
+					"data": {
+						"transform": {
+							"translation": [
+								0,
+								2,
+								0
+							],
+							"rotation": [
+								0,
+								0,
+								0,
+								1
+							],
+							"scale": [
+								1,
+								1,
+								1
+							]
+						}
+					}
+				}
+			],
+			"state": {
+				"label": "ObjectModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						0,
+						2,
+						0
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"children": []
+			}
+		},
+		{
+			"name": "addChildren",
+			"call": "addChildren",
+			"args": [
+				[
+					"00000000-0000-4000-8000-000000000900"
+				],
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-817893187243",
+					"command": "ADD_CHILDREN",
+					"data": {
+						"children": [
+							"00000000-0000-4000-8000-000000000900"
+						]
+					}
+				}
+			],
+			"state": {
+				"label": "ObjectModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						0,
+						2,
+						0
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"children": [
+					"00000000-0000-4000-8000-000000000900"
+				]
+			}
+		},
+		{
+			"name": "removeChildren",
+			"call": "removeChildren",
+			"args": [
+				[
+					"00000000-0000-4000-8000-000000000900"
+				],
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-817893187243",
+					"command": "REMOVE_CHILDREN",
+					"data": {
+						"children": [
+							"00000000-0000-4000-8000-000000000900"
+						]
+					}
+				}
+			],
+			"state": {
+				"label": "ObjectModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						0,
+						2,
+						0
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"children": []
+			}
+		},
+		{
+			"name": "addChildren again",
+			"call": "addChildren",
+			"args": [
+				[
+					"00000000-0000-4000-8000-000000000900"
+				],
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-817893187243",
+					"command": "ADD_CHILDREN",
+					"data": {
+						"children": [
+							"00000000-0000-4000-8000-000000000900"
+						]
+					}
+				}
+			],
+			"state": {
+				"label": "ObjectModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						0,
+						2,
+						0
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"children": [
+					"00000000-0000-4000-8000-000000000900"
+				]
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-817893187243",
+				"command": "SET_STATE",
+				"data": {
+					"label": "ObjectModule",
+					"lock": false,
+					"transform": {
+						"translation": [
+							0,
+							2,
+							0
+						],
+						"rotation": [
+							0,
+							0,
+							0,
+							1
+						],
+						"scale": [
+							1,
+							1,
+							1
+						]
+					},
+					"children": [
+						"00000000-0000-4000-8000-000000000900"
+					]
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-817893187243",
+				"command": "REMOVE_CHILDREN",
+				"data": {
+					"children": [
+						"00000000-0000-4000-8000-000000000900"
+					]
+				}
+			},
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-817893187243"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "ObjectModule",
+			"lock": false,
+			"transform": {
+				"translation": [
+					0,
+					2,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0,
+					1
+				],
+				"scale": [
+					1,
+					1,
+					1
+				]
+			},
+			"children": [
+				"00000000-0000-4000-8000-000000000900"
+			]
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "ObjectModule",
+			"lock": false,
+			"transform": {
+				"translation": [
+					0,
+					2,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0,
+					1
+				],
+				"scale": [
+					1,
+					1,
+					1
+				]
+			},
+			"children": [
+				"00000000-0000-4000-8000-000000000900"
+			]
+		},
+		"sends": []
+	}
+}

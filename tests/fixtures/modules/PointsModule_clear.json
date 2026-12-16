@@ -1,0 +1,131 @@
+{
+	"formatVersion": 1,
+	"name": "PointsModule clear",
+	"type": "PointsModule",
+	"moduleUUID": "00000000-0000-4000-8000-910862200892",
+	"extraModules": [],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "PointsModule",
+					"UUID": "00000000-0000-4000-8000-910862200892"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "addPoints",
+			"call": "addPoints",
+			"args": [
+				[
+					{
+						"UUID": "00000000-0000-4000-8000-000000000912",
+						"position": [
+							1,
+							2,
+							3
+						]
+					}
+				],
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-910862200892",
+					"command": "ADD_POINTS",
+					"data": {
+						"points": [
+							{
+								"UUID": "00000000-0000-4000-8000-000000000912",
+								"position": [
+									1,
+									2,
+									3
+								]
+							}
+						]
+					}
+				}
+			],
+			"state": {
+				"label": "PointsModule",
+				"lock": false,
+				"points": [
+					{
+						"UUID": "00000000-0000-4000-8000-000000000912",
+						"position": [
+							1,
+							2,
+							3
+						]
+					}
+				]
+			}
+		},
+		{
+			"name": "clear",
+			"call": "clear",
+			"args": [
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-910862200892",
+					"command": "CLEAR",
+					"data": {}
+				}
+			],
+			"state": {
+				"label": "PointsModule",
+				"lock": false,
+				"points": []
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-910862200892",
+				"command": "SET_STATE",
+				"data": {
+					"label": "PointsModule",
+					"lock": false,
+					"points": []
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-910862200892"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "PointsModule",
+			"lock": false,
+			"points": []
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "PointsModule",
+			"lock": false,
+			"points": []
+		},
+		"sends": []
+	}
+}

@@ -1,0 +1,274 @@
+{
+	"formatVersion": 1,
+	"name": "TextLogModule",
+	"type": "TextLogModule",
+	"moduleUUID": "00000000-0000-4000-8000-362725343235",
+	"extraModules": [],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "TextLogModule",
+					"UUID": "00000000-0000-4000-8000-362725343235"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "addText first",
+			"call": "addText",
+			"args": [
+				"first",
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-362725343235",
+					"command": "ADD_TEXT",
+					"data": {
+						"textLog": {
+							"UUID": "<uuid:0>",
+							"text": "first",
+							"id": "<uuid:1>"
+						}
+					}
+				}
+			],
+			"state": {
+				"label": "TextLogModule",
+				"lock": false,
+				"textLogs": [
+					{
+						"UUID": "<uuid:0>",
+						"text": "first",
+						"id": "<uuid:1>"
+					}
+				]
+			}
+		},
+		{
+			"name": "addText second",
+			"call": "addText",
+			"args": [
+				"second",
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-362725343235",
+					"command": "ADD_TEXT",
+					"data": {
+						"textLog": {
+							"UUID": "<uuid:2>",
+							"text": "second",
+							"id": "<uuid:1>"
+						}
+					}
+				}
+			],
+			"state": {
+				"label": "TextLogModule",
+				"lock": false,
+				"textLogs": [
+					{
+						"UUID": "<uuid:0>",
+						"text": "first",
+						"id": "<uuid:1>"
+					},
+					{
+						"UUID": "<uuid:2>",
+						"text": "second",
+						"id": "<uuid:1>"
+					}
+				]
+			}
+		},
+		{
+			"name": "updateText",
+			"call": "updateText",
+			"args": [
+				{
+					"UUID": "<uuid:0>",
+					"text": "first edited"
+				},
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-362725343235",
+					"command": "UPDATE_TEXT",
+					"data": {
+						"textLog": {
+							"UUID": "<uuid:0>",
+							"text": "first edited",
+							"id": "<uuid:1>"
+						}
+					}
+				}
+			],
+			"state": {
+				"label": "TextLogModule",
+				"lock": false,
+				"textLogs": [
+					{
+						"UUID": "<uuid:0>",
+						"text": "first edited",
+						"id": "<uuid:1>"
+					},
+					{
+						"UUID": "<uuid:2>",
+						"text": "second",
+						"id": "<uuid:1>"
+					}
+				]
+			}
+		},
+		{
+			"name": "removeText",
+			"call": "removeText",
+			"args": [
+				{
+					"UUID": "<uuid:2>"
+				},
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-362725343235",
+					"command": "REMOVE_TEXT",
+					"data": {
+						"textLog": {
+							"UUID": "<uuid:2>"
+						}
+					}
+				}
+			],
+			"state": {
+				"label": "TextLogModule",
+				"lock": false,
+				"textLogs": [
+					{
+						"UUID": "<uuid:0>",
+						"text": "first edited",
+						"id": "<uuid:1>"
+					}
+				]
+			}
+		},
+		{
+			"name": "addText third",
+			"call": "addText",
+			"args": [
+				"third",
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-362725343235",
+					"command": "ADD_TEXT",
+					"data": {
+						"textLog": {
+							"UUID": "<uuid:3>",
+							"text": "third",
+							"id": "<uuid:1>"
+						}
+					}
+				}
+			],
+			"state": {
+				"label": "TextLogModule",
+				"lock": false,
+				"textLogs": [
+					{
+						"UUID": "<uuid:0>",
+						"text": "first edited",
+						"id": "<uuid:1>"
+					},
+					{
+						"UUID": "<uuid:3>",
+						"text": "third",
+						"id": "<uuid:1>"
+					}
+				]
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-362725343235",
+				"command": "SET_STATE",
+				"data": {
+					"label": "TextLogModule",
+					"lock": false,
+					"textLogs": [
+						{
+							"UUID": "<uuid:0>",
+							"text": "first edited",
+							"id": "<uuid:1>"
+						},
+						{
+							"UUID": "<uuid:3>",
+							"text": "third",
+							"id": "<uuid:1>"
+						}
+					]
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-362725343235"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "TextLogModule",
+			"lock": false,
+			"textLogs": [
+				{
+					"UUID": "<uuid:0>",
+					"text": "first edited",
+					"id": "<uuid:1>"
+				},
+				{
+					"UUID": "<uuid:3>",
+					"text": "third",
+					"id": "<uuid:1>"
+				}
+			]
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "TextLogModule",
+			"lock": false,
+			"textLogs": [
+				{
+					"UUID": "<uuid:0>",
+					"text": "first edited",
+					"id": "<uuid:1>"
+				},
+				{
+					"UUID": "<uuid:3>",
+					"text": "third",
+					"id": "<uuid:1>"
+				}
+			]
+		},
+		"sends": []
+	}
+}

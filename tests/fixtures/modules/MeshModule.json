@@ -1,0 +1,270 @@
+{
+	"formatVersion": 1,
+	"name": "MeshModule",
+	"type": "MeshModule",
+	"moduleUUID": "00000000-0000-4000-8000-251462209241",
+	"extraModules": [],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "MeshModule",
+					"UUID": "00000000-0000-4000-8000-251462209241"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "setData",
+			"call": "setData",
+			"args": [
+				{
+					"positions": [
+						0,
+						0,
+						0,
+						1,
+						0,
+						0,
+						0,
+						1,
+						0
+					],
+					"indices": [
+						0,
+						1,
+						2
+					]
+				},
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-251462209241",
+					"command": "SET_DATA",
+					"data": {
+						"data": {
+							"positions": [
+								0,
+								0,
+								0,
+								1,
+								0,
+								0,
+								0,
+								1,
+								0
+							],
+							"indices": [
+								0,
+								1,
+								2
+							]
+						}
+					}
+				}
+			],
+			"state": {
+				"label": "MeshModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						0,
+						0,
+						0
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"children": [],
+				"data": {
+					"positions": [
+						0,
+						0,
+						0,
+						1,
+						0,
+						0,
+						0,
+						1,
+						0
+					],
+					"indices": [
+						0,
+						1,
+						2
+					]
+				}
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-251462209241",
+				"command": "SET_STATE",
+				"data": {
+					"label": "MeshModule",
+					"lock": false,
+					"transform": {
+						"translation": [
+							0,
+							0,
+							0
+						],
+						"rotation": [
+							0,
+							0,
+							0,
+							1
+						],
+						"scale": [
+							1,
+							1,
+							1
+						]
+					},
+					"children": [],
+					"data": {
+						"positions": [
+							0,
+							0,
+							0,
+							1,
+							0,
+							0,
+							0,
+							1,
+							0
+						],
+						"indices": [
+							0,
+							1,
+							2
+						]
+					}
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-251462209241",
+				"command": "REMOVE_CHILDREN",
+				"data": {
+					"children": []
+				}
+			},
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-251462209241"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "MeshModule",
+			"lock": false,
+			"transform": {
+				"translation": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0,
+					1
+				],
+				"scale": [
+					1,
+					1,
+					1
+				]
+			},
+			"children": [],
+			"data": {
+				"positions": [
+					0,
+					0,
+					0,
+					1,
+					0,
+					0,
+					0,
+					1,
+					0
+				],
+				"indices": [
+					0,
+					1,
+					2
+				]
+			}
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "MeshModule",
+			"lock": false,
+			"transform": {
+				"translation": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0,
+					1
+				],
+				"scale": [
+					1,
+					1,
+					1
+				]
+			},
+			"children": [],
+			"data": {
+				"positions": [
+					0,
+					0,
+					0,
+					1,
+					0,
+					0,
+					0,
+					1,
+					0
+				],
+				"indices": [
+					0,
+					1,
+					2
+				]
+			}
+		},
+		"sends": []
+	}
+}

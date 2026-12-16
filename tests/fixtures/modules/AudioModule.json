@@ -1,0 +1,557 @@
+{
+	"formatVersion": 1,
+	"name": "AudioModule",
+	"type": "AudioModule",
+	"moduleUUID": "00000000-0000-4000-8000-553197735362",
+	"extraModules": [],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "AudioModule",
+					"UUID": "00000000-0000-4000-8000-553197735362"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "setData",
+			"call": "setData",
+			"args": [
+				{
+					"name": "a.ogg",
+					"type": "audio/ogg",
+					"data": "data:audio/ogg;base64,AAAA",
+					"duration": 10
+				},
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-553197735362",
+					"command": "SET_DATA",
+					"data": {
+						"data": {
+							"name": "a.ogg",
+							"type": "audio/ogg",
+							"data": "data:audio/ogg;base64,AAAA",
+							"duration": 10
+						}
+					}
+				}
+			],
+			"state": {
+				"label": "AudioModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						0,
+						0,
+						0
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"children": [],
+				"data": {
+					"name": "a.ogg",
+					"type": "audio/ogg",
+					"data": "data:audio/ogg;base64,AAAA",
+					"duration": 10
+				},
+				"loop": false,
+				"volume": 1,
+				"playback": {
+					"playing": false,
+					"offset": 0,
+					"startTime": null
+				}
+			}
+		},
+		{
+			"name": "setLoop",
+			"call": "setLoop",
+			"args": [
+				true,
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-553197735362",
+					"command": "SET_LOOP",
+					"data": {
+						"loop": true
+					}
+				}
+			],
+			"state": {
+				"label": "AudioModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						0,
+						0,
+						0
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"children": [],
+				"data": {
+					"name": "a.ogg",
+					"type": "audio/ogg",
+					"data": "data:audio/ogg;base64,AAAA",
+					"duration": 10
+				},
+				"loop": true,
+				"volume": 1,
+				"playback": {
+					"playing": false,
+					"offset": 0,
+					"startTime": null
+				}
+			}
+		},
+		{
+			"name": "setVolume",
+			"call": "setVolume",
+			"args": [
+				0.5,
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-553197735362",
+					"command": "SET_VOLUME",
+					"data": {
+						"volume": 0.5
+					}
+				}
+			],
+			"state": {
+				"label": "AudioModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						0,
+						0,
+						0
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"children": [],
+				"data": {
+					"name": "a.ogg",
+					"type": "audio/ogg",
+					"data": "data:audio/ogg;base64,AAAA",
+					"duration": 10
+				},
+				"loop": true,
+				"volume": 0.5,
+				"playback": {
+					"playing": false,
+					"offset": 0,
+					"startTime": null
+				}
+			}
+		},
+		{
+			"name": "setPlayback",
+			"call": "setPlayback",
+			"args": [
+				{
+					"playing": true,
+					"offset": 2,
+					"startTime": 1000
+				},
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-553197735362",
+					"command": "PLAY",
+					"data": {
+						"playing": true,
+						"offset": 2,
+						"startTime": 1000
+					}
+				}
+			],
+			"state": {
+				"label": "AudioModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						0,
+						0,
+						0
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"children": [],
+				"data": {
+					"name": "a.ogg",
+					"type": "audio/ogg",
+					"data": "data:audio/ogg;base64,AAAA",
+					"duration": 10
+				},
+				"loop": true,
+				"volume": 0.5,
+				"playback": {
+					"playing": true,
+					"offset": 2,
+					"startTime": 1000
+				}
+			}
+		},
+		{
+			"name": "play false",
+			"call": "play",
+			"args": [
+				false,
+				true
+			],
+			"now": 4000,
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-553197735362",
+					"command": "PLAY",
+					"data": {
+						"playing": false,
+						"offset": 5,
+						"startTime": null
+					}
+				}
+			],
+			"state": {
+				"label": "AudioModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						0,
+						0,
+						0
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"children": [],
+				"data": {
+					"name": "a.ogg",
+					"type": "audio/ogg",
+					"data": "data:audio/ogg;base64,AAAA",
+					"duration": 10
+				},
+				"loop": true,
+				"volume": 0.5,
+				"playback": {
+					"playing": false,
+					"offset": 5,
+					"startTime": null
+				}
+			}
+		},
+		{
+			"name": "play",
+			"call": "play",
+			"args": [
+				true,
+				true
+			],
+			"now": 5000,
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-553197735362",
+					"command": "PLAY",
+					"data": {
+						"playing": true,
+						"offset": 5,
+						"startTime": 5000
+					}
+				}
+			],
+			"state": {
+				"label": "AudioModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						0,
+						0,
+						0
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"children": [],
+				"data": {
+					"name": "a.ogg",
+					"type": "audio/ogg",
+					"data": "data:audio/ogg;base64,AAAA",
+					"duration": 10
+				},
+				"loop": true,
+				"volume": 0.5,
+				"playback": {
+					"playing": true,
+					"offset": 5,
+					"startTime": 5000
+				}
+			}
+		},
+		{
+			"name": "stop",
+			"call": "stop",
+			"args": [
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-553197735362",
+					"command": "PLAY",
+					"data": {
+						"playing": false,
+						"offset": 0,
+						"startTime": null
+					}
+				}
+			],
+			"state": {
+				"label": "AudioModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						0,
+						0,
+						0
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"children": [],
+				"data": {
+					"name": "a.ogg",
+					"type": "audio/ogg",
+					"data": "data:audio/ogg;base64,AAAA",
+					"duration": 10
+				},
+				"loop": true,
+				"volume": 0.5,
+				"playback": {
+					"playing": false,
+					"offset": 0,
+					"startTime": null
+				}
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-553197735362",
+				"command": "SET_STATE",
+				"data": {
+					"label": "AudioModule",
+					"lock": false,
+					"transform": {
+						"translation": [
+							0,
+							0,
+							0
+						],
+						"rotation": [
+							0,
+							0,
+							0,
+							1
+						],
+						"scale": [
+							1,
+							1,
+							1
+						]
+					},
+					"children": [],
+					"data": {
+						"name": "a.ogg",
+						"type": "audio/ogg",
+						"data": "data:audio/ogg;base64,AAAA",
+						"duration": 10
+					},
+					"loop": true,
+					"volume": 0.5,
+					"playback": {
+						"playing": false,
+						"offset": 0,
+						"startTime": null
+					}
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-553197735362",
+				"command": "REMOVE_CHILDREN",
+				"data": {
+					"children": []
+				}
+			},
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-553197735362"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "AudioModule",
+			"lock": false,
+			"transform": {
+				"translation": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0,
+					1
+				],
+				"scale": [
+					1,
+					1,
+					1
+				]
+			},
+			"children": [],
+			"data": {
+				"name": "a.ogg",
+				"type": "audio/ogg",
+				"data": "data:audio/ogg;base64,AAAA",
+				"duration": 10
+			},
+			"loop": true,
+			"volume": 0.5,
+			"playback": {
+				"playing": false,
+				"offset": 0,
+				"startTime": null
+			}
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "AudioModule",
+			"lock": false,
+			"transform": {
+				"translation": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0,
+					1
+				],
+				"scale": [
+					1,
+					1,
+					1
+				]
+			},
+			"children": [],
+			"data": {
+				"name": "a.ogg",
+				"type": "audio/ogg",
+				"data": "data:audio/ogg;base64,AAAA",
+				"duration": 10
+			},
+			"loop": true,
+			"volume": 0.5,
+			"playback": {
+				"playing": false,
+				"offset": 0,
+				"startTime": null
+			}
+		},
+		"sends": []
+	}
+}

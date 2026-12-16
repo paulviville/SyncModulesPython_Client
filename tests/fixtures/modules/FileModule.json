@@ -1,0 +1,109 @@
+{
+	"formatVersion": 1,
+	"name": "FileModule",
+	"type": "FileModule",
+	"moduleUUID": "00000000-0000-4000-8000-390420424488",
+	"extraModules": [],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "FileModule",
+					"UUID": "00000000-0000-4000-8000-390420424488"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "updateFile",
+			"call": "updateFile",
+			"args": [
+				{
+					"name": "a.txt",
+					"type": "text/plain",
+					"data": "abc"
+				},
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-390420424488",
+					"command": "UPDATE_FILE",
+					"data": {
+						"file": {
+							"name": "a.txt",
+							"type": "text/plain",
+							"data": "abc"
+						}
+					}
+				}
+			],
+			"state": {
+				"label": "FileModule",
+				"lock": false,
+				"file": {
+					"name": "a.txt",
+					"type": "text/plain",
+					"data": "abc"
+				}
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-390420424488",
+				"command": "SET_STATE",
+				"data": {
+					"label": "FileModule",
+					"lock": false,
+					"file": {
+						"name": "a.txt",
+						"type": "text/plain",
+						"data": "abc"
+					}
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-390420424488"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "FileModule",
+			"lock": false,
+			"file": {
+				"name": "a.txt",
+				"type": "text/plain",
+				"data": "abc"
+			}
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "FileModule",
+			"lock": false,
+			"file": {
+				"name": "a.txt",
+				"type": "text/plain",
+				"data": "abc"
+			}
+		},
+		"sends": []
+	}
+}

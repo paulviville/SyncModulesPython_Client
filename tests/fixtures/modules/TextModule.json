@@ -1,0 +1,85 @@
+{
+	"formatVersion": 1,
+	"name": "TextModule",
+	"type": "TextModule",
+	"moduleUUID": "00000000-0000-4000-8000-477030448665",
+	"extraModules": [],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "TextModule",
+					"UUID": "00000000-0000-4000-8000-477030448665"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "updateText",
+			"call": "updateText",
+			"args": [
+				"hello",
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-477030448665",
+					"command": "UPDATE_TEXT",
+					"data": {
+						"text": "hello"
+					}
+				}
+			],
+			"state": {
+				"label": "TextModule",
+				"lock": false,
+				"text": "hello"
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-477030448665",
+				"command": "SET_STATE",
+				"data": {
+					"label": "TextModule",
+					"lock": false,
+					"text": "hello"
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-477030448665"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "TextModule",
+			"lock": false,
+			"text": "hello"
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "TextModule",
+			"lock": false,
+			"text": "hello"
+		},
+		"sends": []
+	}
+}

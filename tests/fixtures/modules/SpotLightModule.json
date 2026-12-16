@@ -1,0 +1,304 @@
+{
+	"formatVersion": 1,
+	"name": "SpotLightModule",
+	"type": "SpotLightModule",
+	"moduleUUID": "00000000-0000-4000-8000-684937953440",
+	"extraModules": [],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "SpotLightModule",
+					"UUID": "00000000-0000-4000-8000-684937953440"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "setDistance",
+			"call": "setDistance",
+			"args": [
+				20,
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-684937953440",
+					"command": "SET_DISTANCE",
+					"data": {
+						"distance": 20
+					}
+				}
+			],
+			"state": {
+				"label": "SpotLightModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						0,
+						0,
+						0
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"children": [],
+				"color": [
+					1,
+					1,
+					1
+				],
+				"intensity": 1,
+				"distance": 20,
+				"decay": 2,
+				"angle": 1.0471975511965976,
+				"penumbra": 0
+			}
+		},
+		{
+			"name": "setPenumbra",
+			"call": "setPenumbra",
+			"args": [
+				0.5,
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-684937953440",
+					"command": "SET_PENUMBRA",
+					"data": {
+						"penumbra": 0.5
+					}
+				}
+			],
+			"state": {
+				"label": "SpotLightModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						0,
+						0,
+						0
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"children": [],
+				"color": [
+					1,
+					1,
+					1
+				],
+				"intensity": 1,
+				"distance": 20,
+				"decay": 2,
+				"angle": 1.0471975511965976,
+				"penumbra": 0.5
+			}
+		},
+		{
+			"name": "setAngle",
+			"call": "setAngle",
+			"args": [
+				0.25,
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-684937953440",
+					"command": "SET_ANGLE",
+					"data": {
+						"angle": 0.25
+					}
+				}
+			],
+			"state": {
+				"label": "SpotLightModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						0,
+						0,
+						0
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"children": [],
+				"color": [
+					1,
+					1,
+					1
+				],
+				"intensity": 1,
+				"distance": 20,
+				"decay": 2,
+				"angle": 0.25,
+				"penumbra": 0.5
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-684937953440",
+				"command": "SET_STATE",
+				"data": {
+					"label": "SpotLightModule",
+					"lock": false,
+					"transform": {
+						"translation": [
+							0,
+							0,
+							0
+						],
+						"rotation": [
+							0,
+							0,
+							0,
+							1
+						],
+						"scale": [
+							1,
+							1,
+							1
+						]
+					},
+					"children": [],
+					"color": [
+						1,
+						1,
+						1
+					],
+					"intensity": 1,
+					"distance": 20,
+					"decay": 2,
+					"angle": 0.25,
+					"penumbra": 0.5
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-684937953440",
+				"command": "REMOVE_CHILDREN",
+				"data": {
+					"children": []
+				}
+			},
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-684937953440"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "SpotLightModule",
+			"lock": false,
+			"transform": {
+				"translation": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0,
+					1
+				],
+				"scale": [
+					1,
+					1,
+					1
+				]
+			},
+			"children": [],
+			"color": [
+				1,
+				1,
+				1
+			],
+			"intensity": 1,
+			"distance": 20,
+			"decay": 2,
+			"angle": 0.25,
+			"penumbra": 0.5
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "SpotLightModule",
+			"lock": false,
+			"transform": {
+				"translation": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0,
+					1
+				],
+				"scale": [
+					1,
+					1,
+					1
+				]
+			},
+			"children": [],
+			"color": [
+				1,
+				1,
+				1
+			],
+			"intensity": 1,
+			"distance": 20,
+			"decay": 2,
+			"angle": 0.25,
+			"penumbra": 0.5
+		},
+		"sends": []
+	}
+}

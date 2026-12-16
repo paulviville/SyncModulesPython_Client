@@ -1,0 +1,168 @@
+{
+	"formatVersion": 1,
+	"name": "ImageModule",
+	"type": "ImageModule",
+	"moduleUUID": "00000000-0000-4000-8000-439942919047",
+	"extraModules": [],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "ImageModule",
+					"UUID": "00000000-0000-4000-8000-439942919047"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "setImage",
+			"call": "setImage",
+			"args": [
+				"data:image/png;base64,AAAA",
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-439942919047",
+					"command": "SET_IMAGE",
+					"data": {
+						"image": "data:image/png;base64,AAAA"
+					}
+				}
+			],
+			"state": {
+				"label": "ImageModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						0,
+						0,
+						0
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"children": [],
+				"image": "data:image/png;base64,AAAA"
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-439942919047",
+				"command": "SET_STATE",
+				"data": {
+					"label": "ImageModule",
+					"lock": false,
+					"transform": {
+						"translation": [
+							0,
+							0,
+							0
+						],
+						"rotation": [
+							0,
+							0,
+							0,
+							1
+						],
+						"scale": [
+							1,
+							1,
+							1
+						]
+					},
+					"children": [],
+					"image": "data:image/png;base64,AAAA"
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-439942919047",
+				"command": "REMOVE_CHILDREN",
+				"data": {
+					"children": []
+				}
+			},
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-439942919047"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "ImageModule",
+			"lock": false,
+			"transform": {
+				"translation": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0,
+					1
+				],
+				"scale": [
+					1,
+					1,
+					1
+				]
+			},
+			"children": [],
+			"image": "data:image/png;base64,AAAA"
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "ImageModule",
+			"lock": false,
+			"transform": {
+				"translation": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0,
+					1
+				],
+				"scale": [
+					1,
+					1,
+					1
+				]
+			},
+			"children": [],
+			"image": "data:image/png;base64,AAAA"
+		},
+		"sends": []
+	}
+}

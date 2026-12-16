@@ -96,7 +96,7 @@ class CoreTest ( unittest.TestCase ):
 		self.assertIs( registry.getModule( registry.UUID ), registry )
 
 		with self.assertLogs( "SyncModules", "WARNING" ):
-			self.assertIsNone( registry.addModule( "GLTFModule", sync=True ) )
+			self.assertIsNone( registry.addModule( "NotAModule", sync=True ) )
 		self.assertEqual( len( outputs ), 1 )
 
 	def testRemovedModule ( self ):

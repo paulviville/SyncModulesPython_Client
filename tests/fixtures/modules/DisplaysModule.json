@@ -1,0 +1,641 @@
+{
+	"formatVersion": 1,
+	"name": "DisplaysModule",
+	"type": "DisplaysModule",
+	"moduleUUID": "00000000-0000-4000-8000-378312291805",
+	"extraModules": [
+		{
+			"type": "OCameraModule",
+			"UUID": "00000000-0000-4000-8000-000000000902"
+		}
+	],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "DisplaysModule",
+					"UUID": "00000000-0000-4000-8000-378312291805"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "setId",
+			"call": "setId",
+			"args": [
+				"display",
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-378312291805",
+					"command": "SET_ID",
+					"data": {
+						"id": "display"
+					}
+				}
+			],
+			"state": {
+				"label": "DisplaysModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						0,
+						0,
+						0
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"children": [],
+				"id": "display",
+				"geometries": [],
+				"eye": [
+					0,
+					0,
+					1
+				],
+				"cameras": {}
+			}
+		},
+		{
+			"name": "setGeometries",
+			"call": "setGeometries",
+			"args": [
+				[
+					{
+						"label": "display",
+						"corners": [
+							[
+								0,
+								0,
+								0
+							],
+							[
+								1,
+								0,
+								0
+							],
+							[
+								0,
+								1,
+								0
+							],
+							[
+								1,
+								1,
+								0
+							]
+						]
+					}
+				],
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-378312291805",
+					"command": "SET_GEOMETRIES",
+					"data": {
+						"geometries": [
+							{
+								"label": "display",
+								"corners": [
+									[
+										0,
+										0,
+										0
+									],
+									[
+										1,
+										0,
+										0
+									],
+									[
+										0,
+										1,
+										0
+									],
+									[
+										1,
+										1,
+										0
+									]
+								]
+							}
+						]
+					}
+				}
+			],
+			"state": {
+				"label": "DisplaysModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						0,
+						0,
+						0
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"children": [],
+				"id": "display",
+				"geometries": [
+					{
+						"label": "display",
+						"corners": [
+							[
+								0,
+								0,
+								0
+							],
+							[
+								1,
+								0,
+								0
+							],
+							[
+								0,
+								1,
+								0
+							],
+							[
+								1,
+								1,
+								0
+							]
+						]
+					}
+				],
+				"eye": [
+					0,
+					0,
+					1
+				],
+				"cameras": {}
+			}
+		},
+		{
+			"name": "setEye",
+			"call": "setEye",
+			"args": [
+				[
+					0.5,
+					0.5,
+					1
+				],
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-378312291805",
+					"command": "SET_EYE",
+					"data": {
+						"eye": [
+							0.5,
+							0.5,
+							1
+						]
+					}
+				}
+			],
+			"state": {
+				"label": "DisplaysModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						0,
+						0,
+						0
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"children": [],
+				"id": "display",
+				"geometries": [
+					{
+						"label": "display",
+						"corners": [
+							[
+								0,
+								0,
+								0
+							],
+							[
+								1,
+								0,
+								0
+							],
+							[
+								0,
+								1,
+								0
+							],
+							[
+								1,
+								1,
+								0
+							]
+						]
+					}
+				],
+				"eye": [
+					0.5,
+					0.5,
+					1
+				],
+				"cameras": {}
+			}
+		},
+		{
+			"name": "attachCamera",
+			"call": "attachCamera",
+			"args": [
+				0,
+				"00000000-0000-4000-8000-000000000902",
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-378312291805",
+					"command": "ATTACH_CAMERA",
+					"data": {
+						"index": 0,
+						"UUID": "00000000-0000-4000-8000-000000000902"
+					}
+				}
+			],
+			"state": {
+				"label": "DisplaysModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						0,
+						0,
+						0
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"children": [
+					"00000000-0000-4000-8000-000000000902"
+				],
+				"id": "display",
+				"geometries": [
+					{
+						"label": "display",
+						"corners": [
+							[
+								0,
+								0,
+								0
+							],
+							[
+								1,
+								0,
+								0
+							],
+							[
+								0,
+								1,
+								0
+							],
+							[
+								1,
+								1,
+								0
+							]
+						]
+					}
+				],
+				"eye": [
+					0.5,
+					0.5,
+					1
+				],
+				"cameras": {
+					"0": "00000000-0000-4000-8000-000000000902"
+				}
+			}
+		},
+		{
+			"name": "detachCamera",
+			"call": "detachCamera",
+			"args": [
+				0,
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-378312291805",
+					"command": "DETACH_CAMERA",
+					"data": {
+						"index": 0
+					}
+				}
+			],
+			"state": {
+				"label": "DisplaysModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						0,
+						0,
+						0
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"children": [],
+				"id": "display",
+				"geometries": [
+					{
+						"label": "display",
+						"corners": [
+							[
+								0,
+								0,
+								0
+							],
+							[
+								1,
+								0,
+								0
+							],
+							[
+								0,
+								1,
+								0
+							],
+							[
+								1,
+								1,
+								0
+							]
+						]
+					}
+				],
+				"eye": [
+					0.5,
+					0.5,
+					1
+				],
+				"cameras": {}
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-378312291805",
+				"command": "SET_STATE",
+				"data": {
+					"label": "DisplaysModule",
+					"lock": false,
+					"transform": {
+						"translation": [
+							0,
+							0,
+							0
+						],
+						"rotation": [
+							0,
+							0,
+							0,
+							1
+						],
+						"scale": [
+							1,
+							1,
+							1
+						]
+					},
+					"children": [],
+					"id": "display",
+					"geometries": [
+						{
+							"label": "display",
+							"corners": [
+								[
+									0,
+									0,
+									0
+								],
+								[
+									1,
+									0,
+									0
+								],
+								[
+									0,
+									1,
+									0
+								],
+								[
+									1,
+									1,
+									0
+								]
+							]
+						}
+					],
+					"eye": [
+						0.5,
+						0.5,
+						1
+					],
+					"cameras": {}
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-378312291805",
+				"command": "REMOVE_CHILDREN",
+				"data": {
+					"children": []
+				}
+			},
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-378312291805"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "DisplaysModule",
+			"lock": false,
+			"transform": {
+				"translation": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0,
+					1
+				],
+				"scale": [
+					1,
+					1,
+					1
+				]
+			},
+			"children": [],
+			"id": "display",
+			"geometries": [
+				{
+					"label": "display",
+					"corners": [
+						[
+							0,
+							0,
+							0
+						],
+						[
+							1,
+							0,
+							0
+						],
+						[
+							0,
+							1,
+							0
+						],
+						[
+							1,
+							1,
+							0
+						]
+					]
+				}
+			],
+			"eye": [
+				0.5,
+				0.5,
+				1
+			],
+			"cameras": {}
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "DisplaysModule",
+			"lock": false,
+			"transform": {
+				"translation": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0,
+					1
+				],
+				"scale": [
+					1,
+					1,
+					1
+				]
+			},
+			"children": [],
+			"id": "display",
+			"geometries": [
+				{
+					"label": "display",
+					"corners": [
+						[
+							0,
+							0,
+							0
+						],
+						[
+							1,
+							0,
+							0
+						],
+						[
+							0,
+							1,
+							0
+						],
+						[
+							1,
+							1,
+							0
+						]
+					]
+				}
+			],
+			"eye": [
+				0.5,
+				0.5,
+				1
+			],
+			"cameras": {}
+		},
+		"sends": []
+	}
+}

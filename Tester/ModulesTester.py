@@ -145,7 +145,10 @@ class ModulesTester:
 		if type == "PingModule" and not network.waitUntil( lambda: len( peers[ 0 ].registry.getModule( UUID ).pongs ) == self.peersCount ):
 			errors.append( "ping: missing pongs" )
 
-		untested = { *constantsValues( ModuleTypes.get( type ).commands ) } - commands - { "ANY", "SET_STATE" }
+		### commands without handler ( GLTFModule SET_SCENE_GRAPH, CLEAR, declared but unused in JS ) cannot be tested
+		Module = ModuleTypes.get( type )
+		handled = { *Module( )._commandCallbacks }
+		untested = { *constantsValues( Module.commands ) } - commands - { "ANY", "SET_STATE" } - ( { *constantsValues( Module.commands ) } - handled )
 		if untested:
 			errors.append( f"commands not in the scenario: { sorted( untested ) }" )
 

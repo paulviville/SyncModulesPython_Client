@@ -1,0 +1,152 @@
+{
+	"formatVersion": 1,
+	"name": "GLTFModule",
+	"type": "GLTFModule",
+	"moduleUUID": "00000000-0000-4000-8000-408387146595",
+	"extraModules": [],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "GLTFModule",
+					"UUID": "00000000-0000-4000-8000-408387146595"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "setNodesMap",
+			"call": "setNodesMap",
+			"args": [
+				[
+					{
+						"nodeId": 0,
+						"nodeUUID": "00000000-0000-4000-8000-000000000950"
+					}
+				],
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-408387146595",
+					"command": "SET_NODES_MAP",
+					"data": {
+						"nodesMap": [
+							{
+								"nodeId": 0,
+								"nodeUUID": "00000000-0000-4000-8000-000000000950"
+							}
+						]
+					}
+				}
+			],
+			"state": {
+				"label": "GLTFModule",
+				"lock": false,
+				"file": {},
+				"nodesMap": [
+					{
+						"nodeId": 0,
+						"nodeUUID": "00000000-0000-4000-8000-000000000950"
+					}
+				],
+				"nodes": []
+			}
+		},
+		{
+			"name": "setLock",
+			"call": "setLock",
+			"args": [
+				true,
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-408387146595",
+					"command": "LOCK",
+					"data": {
+						"lock": true
+					}
+				}
+			],
+			"state": {
+				"label": "GLTFModule",
+				"lock": true,
+				"file": {},
+				"nodesMap": [
+					{
+						"nodeId": 0,
+						"nodeUUID": "00000000-0000-4000-8000-000000000950"
+					}
+				],
+				"nodes": []
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-408387146595",
+				"command": "SET_STATE",
+				"data": {
+					"label": "GLTFModule",
+					"lock": true,
+					"file": {},
+					"nodesMap": [
+						{
+							"nodeId": 0,
+							"nodeUUID": "00000000-0000-4000-8000-000000000950"
+						}
+					],
+					"nodes": []
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-408387146595"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "GLTFModule",
+			"lock": true,
+			"file": {},
+			"nodesMap": [
+				{
+					"nodeId": 0,
+					"nodeUUID": "00000000-0000-4000-8000-000000000950"
+				}
+			],
+			"nodes": []
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "GLTFModule",
+			"lock": true,
+			"file": {},
+			"nodesMap": [
+				{
+					"nodeId": 0,
+					"nodeUUID": "00000000-0000-4000-8000-000000000950"
+				}
+			],
+			"nodes": []
+		},
+		"sends": []
+	}
+}

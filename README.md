@@ -29,7 +29,15 @@ A new module type needs a scenario using all its commands, the tester fails othe
 
 ## Tests
 
-`python -m unittest` runs the tests of the behaviour of each module, of the messages recorded from JS ( `tests/fixtures/wire.json`, copied from SyncModules_TestClient ) and of the client. The client ones are skipped without a server on localhost:3000 ( or the port in `SYNCMODULES_PORT` ).
+`python -m unittest` runs the tests of the behaviour of each module, of the Protocol fixtures ( `tests/fixtures/modules`, `tests/fixtures/malformed.json`, copied from `Protocol/fixtures`: copy them again after a re-export ) and of the client. The client ones are skipped without a server on localhost:3000 ( or the port in `SYNCMODULES_PORT` ). The server must run the same SyncModules version as the library.
+
+## Harness
+
+`harness.py` runs the library behind the JS tester protocol ( `Protocol/SPEC.md` §8 ): JSON lines on stdin / stdout. From `JS/SyncModules_Tester`, with a JS server on a free port:
+
+```
+node index.js --modules --client --live url=ws://localhost:3004 -- <python with websockets> ../../Python/SyncModulesPython_Client/harness.py
+```
 
 ## Network
 

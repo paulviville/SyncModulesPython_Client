@@ -1,0 +1,114 @@
+{
+	"formatVersion": 1,
+	"name": "TextLogModule clear",
+	"type": "TextLogModule",
+	"moduleUUID": "00000000-0000-4000-8000-314061827056",
+	"extraModules": [],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "TextLogModule",
+					"UUID": "00000000-0000-4000-8000-314061827056"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "addText",
+			"call": "addText",
+			"args": [
+				"cleared",
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-314061827056",
+					"command": "ADD_TEXT",
+					"data": {
+						"textLog": {
+							"UUID": "<uuid:0>",
+							"text": "cleared",
+							"id": "<uuid:1>"
+						}
+					}
+				}
+			],
+			"state": {
+				"label": "TextLogModule",
+				"lock": false,
+				"textLogs": [
+					{
+						"UUID": "<uuid:0>",
+						"text": "cleared",
+						"id": "<uuid:1>"
+					}
+				]
+			}
+		},
+		{
+			"name": "clear",
+			"call": "clear",
+			"args": [
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-314061827056",
+					"command": "CLEAR",
+					"data": {}
+				}
+			],
+			"state": {
+				"label": "TextLogModule",
+				"lock": false,
+				"textLogs": []
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-314061827056",
+				"command": "SET_STATE",
+				"data": {
+					"label": "TextLogModule",
+					"lock": false,
+					"textLogs": []
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-314061827056"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "TextLogModule",
+			"lock": false,
+			"textLogs": []
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "TextLogModule",
+			"lock": false,
+			"textLogs": []
+		},
+		"sends": []
+	}
+}

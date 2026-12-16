@@ -1,0 +1,651 @@
+{
+	"formatVersion": 1,
+	"name": "BezierPatchModule",
+	"type": "BezierPatchModule",
+	"moduleUUID": "00000000-0000-4000-8000-898433455189",
+	"extraModules": [],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "BezierPatchModule",
+					"UUID": "00000000-0000-4000-8000-898433455189"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "addPoints",
+			"call": "addPoints",
+			"args": [
+				[
+					{
+						"UUID": "00000000-0000-4000-8000-000000000930",
+						"position": [
+							0,
+							0,
+							0
+						]
+					}
+				],
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-898433455189",
+					"command": "ADD_POINTS",
+					"data": {
+						"points": [
+							{
+								"UUID": "00000000-0000-4000-8000-000000000930",
+								"position": [
+									0,
+									0,
+									0
+								]
+							}
+						]
+					}
+				}
+			],
+			"state": {
+				"label": "BezierPatchModule",
+				"lock": false,
+				"points": [
+					{
+						"UUID": 0,
+						"position": [
+							-1.5,
+							-1.5,
+							0
+						]
+					},
+					{
+						"UUID": 1,
+						"position": [
+							-0.5,
+							-1.5,
+							0
+						]
+					},
+					{
+						"UUID": 2,
+						"position": [
+							0.5,
+							-1.5,
+							0
+						]
+					},
+					{
+						"UUID": 3,
+						"position": [
+							1.5,
+							-1.5,
+							0
+						]
+					},
+					{
+						"UUID": 4,
+						"position": [
+							-1.5,
+							-0.5,
+							0
+						]
+					},
+					{
+						"UUID": 5,
+						"position": [
+							-0.5,
+							-0.5,
+							0
+						]
+					},
+					{
+						"UUID": 6,
+						"position": [
+							0.5,
+							-0.5,
+							0
+						]
+					},
+					{
+						"UUID": 7,
+						"position": [
+							1.5,
+							-0.5,
+							0
+						]
+					},
+					{
+						"UUID": 8,
+						"position": [
+							-1.5,
+							0.5,
+							0
+						]
+					},
+					{
+						"UUID": 9,
+						"position": [
+							-0.5,
+							0.5,
+							0
+						]
+					},
+					{
+						"UUID": 10,
+						"position": [
+							0.5,
+							0.5,
+							0
+						]
+					},
+					{
+						"UUID": 11,
+						"position": [
+							1.5,
+							0.5,
+							0
+						]
+					},
+					{
+						"UUID": 12,
+						"position": [
+							-1.5,
+							1.5,
+							0
+						]
+					},
+					{
+						"UUID": 13,
+						"position": [
+							-0.5,
+							1.5,
+							0
+						]
+					},
+					{
+						"UUID": 14,
+						"position": [
+							0.5,
+							1.5,
+							0
+						]
+					},
+					{
+						"UUID": 15,
+						"position": [
+							1.5,
+							1.5,
+							0
+						]
+					},
+					{
+						"UUID": "00000000-0000-4000-8000-000000000930",
+						"position": [
+							0,
+							0,
+							0
+						]
+					}
+				]
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-898433455189",
+				"command": "SET_STATE",
+				"data": {
+					"label": "BezierPatchModule",
+					"lock": false,
+					"points": [
+						{
+							"UUID": 0,
+							"position": [
+								-1.5,
+								-1.5,
+								0
+							]
+						},
+						{
+							"UUID": 1,
+							"position": [
+								-0.5,
+								-1.5,
+								0
+							]
+						},
+						{
+							"UUID": 2,
+							"position": [
+								0.5,
+								-1.5,
+								0
+							]
+						},
+						{
+							"UUID": 3,
+							"position": [
+								1.5,
+								-1.5,
+								0
+							]
+						},
+						{
+							"UUID": 4,
+							"position": [
+								-1.5,
+								-0.5,
+								0
+							]
+						},
+						{
+							"UUID": 5,
+							"position": [
+								-0.5,
+								-0.5,
+								0
+							]
+						},
+						{
+							"UUID": 6,
+							"position": [
+								0.5,
+								-0.5,
+								0
+							]
+						},
+						{
+							"UUID": 7,
+							"position": [
+								1.5,
+								-0.5,
+								0
+							]
+						},
+						{
+							"UUID": 8,
+							"position": [
+								-1.5,
+								0.5,
+								0
+							]
+						},
+						{
+							"UUID": 9,
+							"position": [
+								-0.5,
+								0.5,
+								0
+							]
+						},
+						{
+							"UUID": 10,
+							"position": [
+								0.5,
+								0.5,
+								0
+							]
+						},
+						{
+							"UUID": 11,
+							"position": [
+								1.5,
+								0.5,
+								0
+							]
+						},
+						{
+							"UUID": 12,
+							"position": [
+								-1.5,
+								1.5,
+								0
+							]
+						},
+						{
+							"UUID": 13,
+							"position": [
+								-0.5,
+								1.5,
+								0
+							]
+						},
+						{
+							"UUID": 14,
+							"position": [
+								0.5,
+								1.5,
+								0
+							]
+						},
+						{
+							"UUID": 15,
+							"position": [
+								1.5,
+								1.5,
+								0
+							]
+						},
+						{
+							"UUID": "00000000-0000-4000-8000-000000000930",
+							"position": [
+								0,
+								0,
+								0
+							]
+						}
+					]
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-898433455189"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "BezierPatchModule",
+			"lock": false,
+			"points": [
+				{
+					"UUID": 0,
+					"position": [
+						-1.5,
+						-1.5,
+						0
+					]
+				},
+				{
+					"UUID": 1,
+					"position": [
+						-0.5,
+						-1.5,
+						0
+					]
+				},
+				{
+					"UUID": 2,
+					"position": [
+						0.5,
+						-1.5,
+						0
+					]
+				},
+				{
+					"UUID": 3,
+					"position": [
+						1.5,
+						-1.5,
+						0
+					]
+				},
+				{
+					"UUID": 4,
+					"position": [
+						-1.5,
+						-0.5,
+						0
+					]
+				},
+				{
+					"UUID": 5,
+					"position": [
+						-0.5,
+						-0.5,
+						0
+					]
+				},
+				{
+					"UUID": 6,
+					"position": [
+						0.5,
+						-0.5,
+						0
+					]
+				},
+				{
+					"UUID": 7,
+					"position": [
+						1.5,
+						-0.5,
+						0
+					]
+				},
+				{
+					"UUID": 8,
+					"position": [
+						-1.5,
+						0.5,
+						0
+					]
+				},
+				{
+					"UUID": 9,
+					"position": [
+						-0.5,
+						0.5,
+						0
+					]
+				},
+				{
+					"UUID": 10,
+					"position": [
+						0.5,
+						0.5,
+						0
+					]
+				},
+				{
+					"UUID": 11,
+					"position": [
+						1.5,
+						0.5,
+						0
+					]
+				},
+				{
+					"UUID": 12,
+					"position": [
+						-1.5,
+						1.5,
+						0
+					]
+				},
+				{
+					"UUID": 13,
+					"position": [
+						-0.5,
+						1.5,
+						0
+					]
+				},
+				{
+					"UUID": 14,
+					"position": [
+						0.5,
+						1.5,
+						0
+					]
+				},
+				{
+					"UUID": 15,
+					"position": [
+						1.5,
+						1.5,
+						0
+					]
+				},
+				{
+					"UUID": "00000000-0000-4000-8000-000000000930",
+					"position": [
+						0,
+						0,
+						0
+					]
+				}
+			]
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "BezierPatchModule",
+			"lock": false,
+			"points": [
+				{
+					"UUID": 0,
+					"position": [
+						-1.5,
+						-1.5,
+						0
+					]
+				},
+				{
+					"UUID": 1,
+					"position": [
+						-0.5,
+						-1.5,
+						0
+					]
+				},
+				{
+					"UUID": 2,
+					"position": [
+						0.5,
+						-1.5,
+						0
+					]
+				},
+				{
+					"UUID": 3,
+					"position": [
+						1.5,
+						-1.5,
+						0
+					]
+				},
+				{
+					"UUID": 4,
+					"position": [
+						-1.5,
+						-0.5,
+						0
+					]
+				},
+				{
+					"UUID": 5,
+					"position": [
+						-0.5,
+						-0.5,
+						0
+					]
+				},
+				{
+					"UUID": 6,
+					"position": [
+						0.5,
+						-0.5,
+						0
+					]
+				},
+				{
+					"UUID": 7,
+					"position": [
+						1.5,
+						-0.5,
+						0
+					]
+				},
+				{
+					"UUID": 8,
+					"position": [
+						-1.5,
+						0.5,
+						0
+					]
+				},
+				{
+					"UUID": 9,
+					"position": [
+						-0.5,
+						0.5,
+						0
+					]
+				},
+				{
+					"UUID": 10,
+					"position": [
+						0.5,
+						0.5,
+						0
+					]
+				},
+				{
+					"UUID": 11,
+					"position": [
+						1.5,
+						0.5,
+						0
+					]
+				},
+				{
+					"UUID": 12,
+					"position": [
+						-1.5,
+						1.5,
+						0
+					]
+				},
+				{
+					"UUID": 13,
+					"position": [
+						-0.5,
+						1.5,
+						0
+					]
+				},
+				{
+					"UUID": 14,
+					"position": [
+						0.5,
+						1.5,
+						0
+					]
+				},
+				{
+					"UUID": 15,
+					"position": [
+						1.5,
+						1.5,
+						0
+					]
+				},
+				{
+					"UUID": "00000000-0000-4000-8000-000000000930",
+					"position": [
+						0,
+						0,
+						0
+					]
+				}
+			]
+		},
+		"sends": []
+	}
+}

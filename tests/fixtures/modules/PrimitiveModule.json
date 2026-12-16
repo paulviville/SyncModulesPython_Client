@@ -1,0 +1,237 @@
+{
+	"formatVersion": 1,
+	"name": "PrimitiveModule",
+	"type": "PrimitiveModule",
+	"moduleUUID": "00000000-0000-4000-8000-710245273107",
+	"extraModules": [],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "PrimitiveModule",
+					"UUID": "00000000-0000-4000-8000-710245273107"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "updatePrimitive",
+			"call": "updatePrimitive",
+			"args": [
+				"Cube",
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-710245273107",
+					"command": "UPDATE_PRIMITIVE",
+					"data": {
+						"primitive": "Cube"
+					}
+				}
+			],
+			"state": {
+				"label": "PrimitiveModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						0,
+						0,
+						0
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"primitive": "Cube",
+				"color": [
+					1,
+					1,
+					1,
+					1
+				]
+			}
+		},
+		{
+			"name": "updateColor",
+			"call": "updateColor",
+			"args": [
+				[
+					0,
+					1,
+					0,
+					1
+				],
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-710245273107",
+					"command": "UPDATE_COLOR",
+					"data": {
+						"color": [
+							0,
+							1,
+							0,
+							1
+						]
+					}
+				}
+			],
+			"state": {
+				"label": "PrimitiveModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						0,
+						0,
+						0
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"primitive": "Cube",
+				"color": [
+					0,
+					1,
+					0,
+					1
+				]
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-710245273107",
+				"command": "SET_STATE",
+				"data": {
+					"label": "PrimitiveModule",
+					"lock": false,
+					"transform": {
+						"translation": [
+							0,
+							0,
+							0
+						],
+						"rotation": [
+							0,
+							0,
+							0,
+							1
+						],
+						"scale": [
+							1,
+							1,
+							1
+						]
+					},
+					"primitive": "Cube",
+					"color": [
+						0,
+						1,
+						0,
+						1
+					]
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-710245273107"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "PrimitiveModule",
+			"lock": false,
+			"transform": {
+				"translation": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0,
+					1
+				],
+				"scale": [
+					1,
+					1,
+					1
+				]
+			},
+			"primitive": "Cube",
+			"color": [
+				0,
+				1,
+				0,
+				1
+			]
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "PrimitiveModule",
+			"lock": false,
+			"transform": {
+				"translation": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0,
+					1
+				],
+				"scale": [
+					1,
+					1,
+					1
+				]
+			},
+			"primitive": "Cube",
+			"color": [
+				0,
+				1,
+				0,
+				1
+			]
+		},
+		"sends": []
+	}
+}

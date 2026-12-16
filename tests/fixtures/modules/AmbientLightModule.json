@@ -1,0 +1,242 @@
+{
+	"formatVersion": 1,
+	"name": "AmbientLightModule",
+	"type": "AmbientLightModule",
+	"moduleUUID": "00000000-0000-4000-8000-766365811082",
+	"extraModules": [],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "AmbientLightModule",
+					"UUID": "00000000-0000-4000-8000-766365811082"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "setColor",
+			"call": "setColor",
+			"args": [
+				[
+					0.5,
+					0.25,
+					1
+				],
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-766365811082",
+					"command": "SET_COLOR",
+					"data": {
+						"color": [
+							0.5,
+							0.25,
+							1
+						]
+					}
+				}
+			],
+			"state": {
+				"label": "AmbientLightModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						0,
+						0,
+						0
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"children": [],
+				"color": [
+					0.5,
+					0.25,
+					1
+				],
+				"intensity": 1
+			}
+		},
+		{
+			"name": "setIntensity",
+			"call": "setIntensity",
+			"args": [
+				2,
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-766365811082",
+					"command": "SET_INTENSITY",
+					"data": {
+						"intensity": 2
+					}
+				}
+			],
+			"state": {
+				"label": "AmbientLightModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						0,
+						0,
+						0
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"children": [],
+				"color": [
+					0.5,
+					0.25,
+					1
+				],
+				"intensity": 2
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-766365811082",
+				"command": "SET_STATE",
+				"data": {
+					"label": "AmbientLightModule",
+					"lock": false,
+					"transform": {
+						"translation": [
+							0,
+							0,
+							0
+						],
+						"rotation": [
+							0,
+							0,
+							0,
+							1
+						],
+						"scale": [
+							1,
+							1,
+							1
+						]
+					},
+					"children": [],
+					"color": [
+						0.5,
+						0.25,
+						1
+					],
+					"intensity": 2
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-766365811082",
+				"command": "REMOVE_CHILDREN",
+				"data": {
+					"children": []
+				}
+			},
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-766365811082"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "AmbientLightModule",
+			"lock": false,
+			"transform": {
+				"translation": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0,
+					1
+				],
+				"scale": [
+					1,
+					1,
+					1
+				]
+			},
+			"children": [],
+			"color": [
+				0.5,
+				0.25,
+				1
+			],
+			"intensity": 2
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "AmbientLightModule",
+			"lock": false,
+			"transform": {
+				"translation": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0,
+					1
+				],
+				"scale": [
+					1,
+					1,
+					1
+				]
+			},
+			"children": [],
+			"color": [
+				0.5,
+				0.25,
+				1
+			],
+			"intensity": 2
+		},
+		"sends": []
+	}
+}

@@ -1,0 +1,232 @@
+{
+	"formatVersion": 1,
+	"name": "NoteModule",
+	"type": "NoteModule",
+	"moduleUUID": "00000000-0000-4000-8000-244844847390",
+	"extraModules": [],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "NoteModule",
+					"UUID": "00000000-0000-4000-8000-244844847390"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "updateText",
+			"call": "updateText",
+			"args": [
+				"first line\nsecond line",
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-244844847390",
+					"command": "UPDATE_TEXT",
+					"data": {
+						"text": "first line\nsecond line"
+					}
+				}
+			],
+			"state": {
+				"label": "NoteModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						0,
+						0,
+						0
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"children": [],
+				"text": "first line\nsecond line"
+			}
+		},
+		{
+			"name": "updateTransform",
+			"call": "updateTransform",
+			"args": [
+				{
+					"translation": [
+						0,
+						1,
+						0
+					]
+				},
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-244844847390",
+					"command": "UPDATE_TRANSFORM",
+					"data": {
+						"transform": {
+							"translation": [
+								0,
+								1,
+								0
+							],
+							"rotation": [
+								0,
+								0,
+								0,
+								1
+							],
+							"scale": [
+								1,
+								1,
+								1
+							]
+						}
+					}
+				}
+			],
+			"state": {
+				"label": "NoteModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						0,
+						1,
+						0
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"children": [],
+				"text": "first line\nsecond line"
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-244844847390",
+				"command": "SET_STATE",
+				"data": {
+					"label": "NoteModule",
+					"lock": false,
+					"transform": {
+						"translation": [
+							0,
+							1,
+							0
+						],
+						"rotation": [
+							0,
+							0,
+							0,
+							1
+						],
+						"scale": [
+							1,
+							1,
+							1
+						]
+					},
+					"children": [],
+					"text": "first line\nsecond line"
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-244844847390",
+				"command": "REMOVE_CHILDREN",
+				"data": {
+					"children": []
+				}
+			},
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-244844847390"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "NoteModule",
+			"lock": false,
+			"transform": {
+				"translation": [
+					0,
+					1,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0,
+					1
+				],
+				"scale": [
+					1,
+					1,
+					1
+				]
+			},
+			"children": [],
+			"text": "first line\nsecond line"
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "NoteModule",
+			"lock": false,
+			"transform": {
+				"translation": [
+					0,
+					1,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0,
+					1
+				],
+				"scale": [
+					1,
+					1,
+					1
+				]
+			},
+			"children": [],
+			"text": "first line\nsecond line"
+		},
+		"sends": []
+	}
+}

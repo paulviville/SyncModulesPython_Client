@@ -1,0 +1,255 @@
+{
+	"formatVersion": 1,
+	"name": "CameraModule",
+	"type": "CameraModule",
+	"moduleUUID": "00000000-0000-4000-8000-181542472209",
+	"extraModules": [],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "CameraModule",
+					"UUID": "00000000-0000-4000-8000-181542472209"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "updateTransform",
+			"call": "updateTransform",
+			"args": [
+				{
+					"translation": [
+						0,
+						1,
+						5
+					]
+				},
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-181542472209",
+					"command": "UPDATE_TRANSFORM",
+					"data": {
+						"transform": {
+							"translation": [
+								0,
+								1,
+								5
+							],
+							"rotation": [
+								0,
+								0,
+								0,
+								1
+							],
+							"scale": [
+								1,
+								1,
+								1
+							]
+						}
+					}
+				}
+			],
+			"state": {
+				"label": "CameraModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						0,
+						1,
+						5
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"camera": {
+					"fov": 50,
+					"aspect": 1.3333333333333333,
+					"near": 0.1,
+					"far": 1
+				}
+			}
+		},
+		{
+			"name": "updateCamera",
+			"call": "updateCamera",
+			"args": [
+				{
+					"fov": 60,
+					"aspect": 1.5,
+					"near": 0.5,
+					"far": 100
+				},
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-181542472209",
+					"command": "UPDATE_CAMERA",
+					"data": {
+						"camera": {
+							"fov": 60,
+							"aspect": 1.5,
+							"near": 0.5,
+							"far": 100
+						}
+					}
+				}
+			],
+			"state": {
+				"label": "CameraModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						0,
+						1,
+						5
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"camera": {
+					"fov": 60,
+					"aspect": 1.5,
+					"near": 0.5,
+					"far": 100
+				}
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-181542472209",
+				"command": "SET_STATE",
+				"data": {
+					"label": "CameraModule",
+					"lock": false,
+					"transform": {
+						"translation": [
+							0,
+							1,
+							5
+						],
+						"rotation": [
+							0,
+							0,
+							0,
+							1
+						],
+						"scale": [
+							1,
+							1,
+							1
+						]
+					},
+					"camera": {
+						"fov": 60,
+						"aspect": 1.5,
+						"near": 0.5,
+						"far": 100
+					}
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-181542472209"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "CameraModule",
+			"lock": false,
+			"transform": {
+				"translation": [
+					0,
+					1,
+					5
+				],
+				"rotation": [
+					0,
+					0,
+					0,
+					1
+				],
+				"scale": [
+					1,
+					1,
+					1
+				]
+			},
+			"camera": {
+				"fov": 60,
+				"aspect": 1.5,
+				"near": 0.5,
+				"far": 100
+			}
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "CameraModule",
+			"lock": false,
+			"transform": {
+				"translation": [
+					0,
+					1,
+					5
+				],
+				"rotation": [
+					0,
+					0,
+					0,
+					1
+				],
+				"scale": [
+					1,
+					1,
+					1
+				]
+			},
+			"camera": {
+				"fov": 60,
+				"aspect": 1.5,
+				"near": 0.5,
+				"far": 100
+			}
+		},
+		"sends": []
+	}
+}

@@ -1,0 +1,85 @@
+{
+	"formatVersion": 1,
+	"name": "SwitchModule",
+	"type": "SwitchModule",
+	"moduleUUID": "00000000-0000-4000-8000-262598760160",
+	"extraModules": [],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "SwitchModule",
+					"UUID": "00000000-0000-4000-8000-262598760160"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "toggle",
+			"call": "toggle",
+			"args": [
+				true,
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-262598760160",
+					"command": "TOGGLE",
+					"data": {
+						"value": true
+					}
+				}
+			],
+			"state": {
+				"label": "SwitchModule",
+				"lock": false,
+				"value": true
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-262598760160",
+				"command": "SET_STATE",
+				"data": {
+					"label": "SwitchModule",
+					"lock": false,
+					"value": true
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-262598760160"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "SwitchModule",
+			"lock": false,
+			"value": true
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "SwitchModule",
+			"lock": false,
+			"value": true
+		},
+		"sends": []
+	}
+}

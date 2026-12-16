@@ -1,0 +1,471 @@
+{
+	"formatVersion": 1,
+	"name": "OCameraModule",
+	"type": "OCameraModule",
+	"moduleUUID": "00000000-0000-4000-8000-100837903328",
+	"extraModules": [],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "OCameraModule",
+					"UUID": "00000000-0000-4000-8000-100837903328"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "updateCamera",
+			"call": "updateCamera",
+			"args": [
+				{
+					"fov": 60,
+					"aspect": 2,
+					"near": 0.5,
+					"far": 100
+				},
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-100837903328",
+					"command": "UPDATE_CAMERA",
+					"data": {
+						"camera": {
+							"fov": 60,
+							"aspect": 2,
+							"near": 0.5,
+							"far": 100
+						}
+					}
+				}
+			],
+			"state": {
+				"label": "OCameraModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						0,
+						0,
+						0
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"children": [],
+				"camera": {
+					"fov": 60,
+					"aspect": 2,
+					"near": 0.5,
+					"far": 100
+				},
+				"matrices": {}
+			}
+		},
+		{
+			"name": "updateMatrix",
+			"call": "updateMatrix",
+			"args": [
+				{
+					"view": [
+						1,
+						0,
+						0,
+						0,
+						0,
+						1,
+						0,
+						0,
+						0,
+						0,
+						1,
+						0,
+						1,
+						2,
+						3,
+						1
+					],
+					"projection": [
+						1,
+						0,
+						0,
+						0,
+						0,
+						1,
+						0,
+						0,
+						0,
+						0,
+						1,
+						0,
+						1,
+						2,
+						3,
+						1
+					]
+				},
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-100837903328",
+					"command": "UPDATE_MATRIX",
+					"data": {
+						"matrices": {
+							"view": [
+								1,
+								0,
+								0,
+								0,
+								0,
+								1,
+								0,
+								0,
+								0,
+								0,
+								1,
+								0,
+								1,
+								2,
+								3,
+								1
+							],
+							"projection": [
+								1,
+								0,
+								0,
+								0,
+								0,
+								1,
+								0,
+								0,
+								0,
+								0,
+								1,
+								0,
+								1,
+								2,
+								3,
+								1
+							]
+						}
+					}
+				}
+			],
+			"state": {
+				"label": "OCameraModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						0,
+						0,
+						0
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"children": [],
+				"camera": {
+					"fov": 60,
+					"aspect": 2,
+					"near": 0.5,
+					"far": 100
+				},
+				"matrices": {
+					"view": [
+						1,
+						0,
+						0,
+						0,
+						0,
+						1,
+						0,
+						0,
+						0,
+						0,
+						1,
+						0,
+						1,
+						2,
+						3,
+						1
+					],
+					"projection": [
+						1,
+						0,
+						0,
+						0,
+						0,
+						1,
+						0,
+						0,
+						0,
+						0,
+						1,
+						0,
+						1,
+						2,
+						3,
+						1
+					]
+				}
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-100837903328",
+				"command": "SET_STATE",
+				"data": {
+					"label": "OCameraModule",
+					"lock": false,
+					"transform": {
+						"translation": [
+							0,
+							0,
+							0
+						],
+						"rotation": [
+							0,
+							0,
+							0,
+							1
+						],
+						"scale": [
+							1,
+							1,
+							1
+						]
+					},
+					"children": [],
+					"camera": {
+						"fov": 60,
+						"aspect": 2,
+						"near": 0.5,
+						"far": 100
+					},
+					"matrices": {
+						"view": [
+							1,
+							0,
+							0,
+							0,
+							0,
+							1,
+							0,
+							0,
+							0,
+							0,
+							1,
+							0,
+							1,
+							2,
+							3,
+							1
+						],
+						"projection": [
+							1,
+							0,
+							0,
+							0,
+							0,
+							1,
+							0,
+							0,
+							0,
+							0,
+							1,
+							0,
+							1,
+							2,
+							3,
+							1
+						]
+					}
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-100837903328",
+				"command": "REMOVE_CHILDREN",
+				"data": {
+					"children": []
+				}
+			},
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-100837903328"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "OCameraModule",
+			"lock": false,
+			"transform": {
+				"translation": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0,
+					1
+				],
+				"scale": [
+					1,
+					1,
+					1
+				]
+			},
+			"children": [],
+			"camera": {
+				"fov": 60,
+				"aspect": 2,
+				"near": 0.5,
+				"far": 100
+			},
+			"matrices": {
+				"view": [
+					1,
+					0,
+					0,
+					0,
+					0,
+					1,
+					0,
+					0,
+					0,
+					0,
+					1,
+					0,
+					1,
+					2,
+					3,
+					1
+				],
+				"projection": [
+					1,
+					0,
+					0,
+					0,
+					0,
+					1,
+					0,
+					0,
+					0,
+					0,
+					1,
+					0,
+					1,
+					2,
+					3,
+					1
+				]
+			}
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "OCameraModule",
+			"lock": false,
+			"transform": {
+				"translation": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0,
+					1
+				],
+				"scale": [
+					1,
+					1,
+					1
+				]
+			},
+			"children": [],
+			"camera": {
+				"fov": 60,
+				"aspect": 2,
+				"near": 0.5,
+				"far": 100
+			},
+			"matrices": {
+				"view": [
+					1,
+					0,
+					0,
+					0,
+					0,
+					1,
+					0,
+					0,
+					0,
+					0,
+					1,
+					0,
+					1,
+					2,
+					3,
+					1
+				],
+				"projection": [
+					1,
+					0,
+					0,
+					0,
+					0,
+					1,
+					0,
+					0,
+					0,
+					0,
+					1,
+					0,
+					1,
+					2,
+					3,
+					1
+				]
+			}
+		},
+		"sends": []
+	}
+}

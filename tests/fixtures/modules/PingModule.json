@@ -1,0 +1,123 @@
+{
+	"formatVersion": 1,
+	"name": "PingModule",
+	"type": "PingModule",
+	"moduleUUID": "00000000-0000-4000-8000-843442266782",
+	"extraModules": [],
+	"replies": [
+		"PONG"
+	],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "PingModule",
+					"UUID": "00000000-0000-4000-8000-843442266782"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "ping",
+			"call": "ping",
+			"args": [
+				true
+			],
+			"now": 1000,
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-843442266782",
+					"command": "PING",
+					"data": {
+						"pingTime": 1000,
+						"pinger": "<uuid:0>"
+					}
+				}
+			],
+			"state": {
+				"label": "PingModule",
+				"lock": false
+			}
+		},
+		{
+			"name": "pong",
+			"call": "pong",
+			"args": [
+				{
+					"pingTime": 1000,
+					"pinger": "00000000-0000-4000-8000-000000000970"
+				},
+				true
+			],
+			"now": 1010,
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-843442266782",
+					"command": "PONG",
+					"data": {
+						"pingTime": 1000,
+						"pinger": "00000000-0000-4000-8000-000000000970",
+						"pongTime": 1010,
+						"ponger": "<uuid:0>"
+					}
+				}
+			],
+			"state": {
+				"label": "PingModule",
+				"lock": false
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-843442266782",
+				"command": "SET_STATE",
+				"data": {
+					"label": "PingModule",
+					"lock": false
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-843442266782"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "PingModule",
+			"lock": false
+		},
+		"sends": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-843442266782",
+				"command": "PONG",
+				"data": {
+					"pingTime": 1000,
+					"pinger": "<uuid:0>",
+					"pongTime": 2000,
+					"ponger": "<uuid:1>"
+				}
+			}
+		]
+	},
+	"lateJoin": {
+		"state": {
+			"label": "PingModule",
+			"lock": false
+		},
+		"sends": []
+	}
+}

@@ -19,6 +19,8 @@ class ModulesTest ( unittest.TestCase ):
 
 	def testChangeDataIsCommandData ( self ):
 		for type, steps in SCENARIOS.items( ):
+			if type in ( "PointsModule", "BezierCurveModule", "BezierPatchModule" ):
+				continue ### legacy, as in JS: the change data is every point, the command data the changed ones
 			module, registry, outputs = createModule( type )
 			changes = [ ]
 			module.setOnChange( module.commands.any, lambda data, change: changes.append( ( change, json.loads( toJSON( data ) ) ) ) )
@@ -44,9 +46,50 @@ class ModulesTest ( unittest.TestCase ):
 		self.assertEqual( module.transform[ "translation" ], [ 0, 0, 0 ] )
 
 		module, _, _ = createModule( "DisplaysModule" )
-		module.addDisplay( { "label": "d", "UUID": "d", "corners": [ [ 0, 0, 0 ] ] } )
-		module.displays[ 0 ][ "corners" ][ 0 ][ 0 ] = 42
-		self.assertEqual( module.displays, [ { "label": "d", "UUID": "d", "corners": [ [ 0, 0, 0 ] ] } ] )
+		module.setGeometries( [ { "label": "d", "corners": [ [ 0, 0, 0 ] ] } ] )
+		module.geometries[ 0 ][ "corners" ][ 0 ][ 0 ] = 42
+		self.assertEqual( module.geometries, [ { "label": "d", "corners": [ [ 0, 0, 0 ] ] } ] )
+
+	def testTags ( self ):
+		module, _, outputs = createModule( "ScalarModule" )
+		outputs.clear( )
+		changes = [ ]
+		module.setOnChange( module.commands.any, lambda data, change: changes.append( ( change, data ) ) )
+
+		module.addTag( "a", True )
+		module.addTag( "a", True )
+		module.removeTag( "x", True )
+		with self.assertLogs( "SyncModules", "WARNING" ):
+			module.addTag( 5, True )
+		self.assertEqual( commandsOf( outputs ), [ "ADD_TAG" ] )
+		self.assertEqual( changes, [ ( "ADD_TAG", { "tag": "a" } ) ] )
+		self.assertTrue( module.hasTag( "a" ) )
+		self.assertEqual( module.getState( )[ "tags" ], [ "a" ] )
+
+		module.setState( { "tags": [ "b", "c" ] } )
+		self.assertEqual( module.tags, [ "b", "c" ] )
+		module.setState( { "label": "kept" } )
+		self.assertEqual( module.tags, [ "b", "c" ] )
+		module.setState( { "tags": "not a list" } )
+		self.assertNotIn( "tags", module.getState( ) )
+
+	def testDecode ( self ):
+		module, _, _ = createModule( "TextModule" )
+		decoded = [ ]
+		decode = module.decode
+		module.decode = lambda payload: decoded.append( payload ) or decode( payload )
+		inputCommand( module, "UPDATE_TEXT", { "text": "t" } )
+		self.assertEqual( len( decoded ), 1 )
+		self.assertEqual( module.text, "t" )
+
+	def testOffAxisMatrices ( self ):
+		DisplaysModule = createModule( "DisplaysModule" )[ 0 ].__class__
+		corners = [ [ -1, -1, 0 ], [ 1, -1, 0 ], [ -1, 1, 0 ], [ 1, 1, 0 ] ]
+		matrices = DisplaysModule.offAxisMatrices( corners, [ 0, 0, 1 ], 1, 10 )
+		self.assertEqual( matrices[ "projection" ][ 0 ], 1 )
+		self.assertEqual( matrices[ "view" ][ 14 ], -1 )
+		self.assertIsNone( DisplaysModule.offAxisMatrices( corners, [ 0, 0, -1 ], 1, 10 ) )
+		self.assertIsNone( DisplaysModule.offAxisMatrices( [ [ 0, 0, 0 ] ] * 4, [ 0, 0, 1 ], 1, 10 ) )
 
 	def testTextLog ( self ):
 		module, _, _ = createModule( "TextLogModule" )

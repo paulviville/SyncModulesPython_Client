@@ -1,0 +1,419 @@
+{
+	"formatVersion": 1,
+	"name": "PointLightModule",
+	"type": "PointLightModule",
+	"moduleUUID": "00000000-0000-4000-8000-576205470610",
+	"extraModules": [],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "PointLightModule",
+					"UUID": "00000000-0000-4000-8000-576205470610"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "updateTransform",
+			"call": "updateTransform",
+			"args": [
+				{
+					"translation": [
+						1,
+						1,
+						1
+					]
+				},
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-576205470610",
+					"command": "UPDATE_TRANSFORM",
+					"data": {
+						"transform": {
+							"translation": [
+								1,
+								1,
+								1
+							],
+							"rotation": [
+								0,
+								0,
+								0,
+								1
+							],
+							"scale": [
+								1,
+								1,
+								1
+							]
+						}
+					}
+				}
+			],
+			"state": {
+				"label": "PointLightModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						1,
+						1,
+						1
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"children": [],
+				"color": [
+					1,
+					1,
+					1
+				],
+				"intensity": 1,
+				"distance": 0,
+				"decay": 2
+			}
+		},
+		{
+			"name": "setColor",
+			"call": "setColor",
+			"args": [
+				[
+					1,
+					0.5,
+					0
+				],
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-576205470610",
+					"command": "SET_COLOR",
+					"data": {
+						"color": [
+							1,
+							0.5,
+							0
+						]
+					}
+				}
+			],
+			"state": {
+				"label": "PointLightModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						1,
+						1,
+						1
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"children": [],
+				"color": [
+					1,
+					0.5,
+					0
+				],
+				"intensity": 1,
+				"distance": 0,
+				"decay": 2
+			}
+		},
+		{
+			"name": "setIntensity",
+			"call": "setIntensity",
+			"args": [
+				3,
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-576205470610",
+					"command": "SET_INTENSITY",
+					"data": {
+						"intensity": 3
+					}
+				}
+			],
+			"state": {
+				"label": "PointLightModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						1,
+						1,
+						1
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"children": [],
+				"color": [
+					1,
+					0.5,
+					0
+				],
+				"intensity": 3,
+				"distance": 0,
+				"decay": 2
+			}
+		},
+		{
+			"name": "setDistance",
+			"call": "setDistance",
+			"args": [
+				10,
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-576205470610",
+					"command": "SET_DISTANCE",
+					"data": {
+						"distance": 10
+					}
+				}
+			],
+			"state": {
+				"label": "PointLightModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						1,
+						1,
+						1
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"children": [],
+				"color": [
+					1,
+					0.5,
+					0
+				],
+				"intensity": 3,
+				"distance": 10,
+				"decay": 2
+			}
+		},
+		{
+			"name": "setDecay",
+			"call": "setDecay",
+			"args": [
+				1,
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-576205470610",
+					"command": "SET_DECAY",
+					"data": {
+						"decay": 1
+					}
+				}
+			],
+			"state": {
+				"label": "PointLightModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						1,
+						1,
+						1
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"children": [],
+				"color": [
+					1,
+					0.5,
+					0
+				],
+				"intensity": 3,
+				"distance": 10,
+				"decay": 1
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-576205470610",
+				"command": "SET_STATE",
+				"data": {
+					"label": "PointLightModule",
+					"lock": false,
+					"transform": {
+						"translation": [
+							1,
+							1,
+							1
+						],
+						"rotation": [
+							0,
+							0,
+							0,
+							1
+						],
+						"scale": [
+							1,
+							1,
+							1
+						]
+					},
+					"children": [],
+					"color": [
+						1,
+						0.5,
+						0
+					],
+					"intensity": 3,
+					"distance": 10,
+					"decay": 1
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-576205470610",
+				"command": "REMOVE_CHILDREN",
+				"data": {
+					"children": []
+				}
+			},
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-576205470610"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "PointLightModule",
+			"lock": false,
+			"transform": {
+				"translation": [
+					1,
+					1,
+					1
+				],
+				"rotation": [
+					0,
+					0,
+					0,
+					1
+				],
+				"scale": [
+					1,
+					1,
+					1
+				]
+			},
+			"children": [],
+			"color": [
+				1,
+				0.5,
+				0
+			],
+			"intensity": 3,
+			"distance": 10,
+			"decay": 1
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "PointLightModule",
+			"lock": false,
+			"transform": {
+				"translation": [
+					1,
+					1,
+					1
+				],
+				"rotation": [
+					0,
+					0,
+					0,
+					1
+				],
+				"scale": [
+					1,
+					1,
+					1
+				]
+			},
+			"children": [],
+			"color": [
+				1,
+				0.5,
+				0
+			],
+			"intensity": 3,
+			"distance": 10,
+			"decay": 1
+		},
+		"sends": []
+	}
+}

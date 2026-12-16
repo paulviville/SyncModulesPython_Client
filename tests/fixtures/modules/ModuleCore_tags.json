@@ -1,0 +1,212 @@
+{
+	"formatVersion": 1,
+	"name": "ModuleCore tags",
+	"type": "ScalarModule",
+	"moduleUUID": "00000000-0000-4000-8000-751982631630",
+	"extraModules": [],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "ScalarModule",
+					"UUID": "00000000-0000-4000-8000-751982631630"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "addTag a",
+			"call": "addTag",
+			"args": [
+				"a",
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-751982631630",
+					"command": "ADD_TAG",
+					"data": {
+						"tag": "a"
+					}
+				}
+			],
+			"state": {
+				"label": "ScalarModule",
+				"lock": false,
+				"tags": [
+					"a"
+				],
+				"value": 0
+			}
+		},
+		{
+			"name": "addTag b",
+			"call": "addTag",
+			"args": [
+				"b",
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-751982631630",
+					"command": "ADD_TAG",
+					"data": {
+						"tag": "b"
+					}
+				}
+			],
+			"state": {
+				"label": "ScalarModule",
+				"lock": false,
+				"tags": [
+					"a",
+					"b"
+				],
+				"value": 0
+			}
+		},
+		{
+			"name": "addTag a again",
+			"call": "addTag",
+			"args": [
+				"a",
+				true
+			],
+			"payloads": [],
+			"state": {
+				"label": "ScalarModule",
+				"lock": false,
+				"tags": [
+					"a",
+					"b"
+				],
+				"value": 0
+			}
+		},
+		{
+			"name": "removeTag a",
+			"call": "removeTag",
+			"args": [
+				"a",
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-751982631630",
+					"command": "REMOVE_TAG",
+					"data": {
+						"tag": "a"
+					}
+				}
+			],
+			"state": {
+				"label": "ScalarModule",
+				"lock": false,
+				"tags": [
+					"b"
+				],
+				"value": 0
+			}
+		},
+		{
+			"name": "removeTag x",
+			"call": "removeTag",
+			"args": [
+				"x",
+				true
+			],
+			"payloads": [],
+			"state": {
+				"label": "ScalarModule",
+				"lock": false,
+				"tags": [
+					"b"
+				],
+				"value": 0
+			}
+		},
+		{
+			"name": "addTag c",
+			"call": "addTag",
+			"args": [
+				"c",
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-751982631630",
+					"command": "ADD_TAG",
+					"data": {
+						"tag": "c"
+					}
+				}
+			],
+			"state": {
+				"label": "ScalarModule",
+				"lock": false,
+				"tags": [
+					"b",
+					"c"
+				],
+				"value": 0
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-751982631630",
+				"command": "SET_STATE",
+				"data": {
+					"label": "ScalarModule",
+					"lock": false,
+					"tags": [
+						"b",
+						"c"
+					],
+					"value": 0
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-751982631630"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "ScalarModule",
+			"lock": false,
+			"tags": [
+				"b",
+				"c"
+			],
+			"value": 0
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "ScalarModule",
+			"lock": false,
+			"tags": [
+				"b",
+				"c"
+			],
+			"value": 0
+		},
+		"sends": []
+	}
+}

@@ -1,0 +1,107 @@
+{
+	"formatVersion": 1,
+	"name": "ScalarModule",
+	"type": "ScalarModule",
+	"moduleUUID": "00000000-0000-4000-8000-310603367832",
+	"extraModules": [],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "ScalarModule",
+					"UUID": "00000000-0000-4000-8000-310603367832"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "updateValue",
+			"call": "updateValue",
+			"args": [
+				3.5,
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-310603367832",
+					"command": "UPDATE_VALUE",
+					"data": {
+						"value": 3.5
+					}
+				}
+			],
+			"state": {
+				"label": "ScalarModule",
+				"lock": false,
+				"value": 3.5
+			}
+		},
+		{
+			"name": "setLabel",
+			"call": "setLabel",
+			"args": [
+				"scalar label",
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-310603367832",
+					"command": "SET_LABEL",
+					"data": {
+						"label": "scalar label"
+					}
+				}
+			],
+			"state": {
+				"label": "scalar label",
+				"lock": false,
+				"value": 3.5
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-310603367832",
+				"command": "SET_STATE",
+				"data": {
+					"label": "scalar label",
+					"lock": false,
+					"value": 3.5
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-310603367832"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "scalar label",
+			"lock": false,
+			"value": 3.5
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "scalar label",
+			"lock": false,
+			"value": 3.5
+		},
+		"sends": []
+	}
+}

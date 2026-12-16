@@ -1,0 +1,78 @@
+{
+	"formatVersion": 1,
+	"name": "TriggerModule",
+	"type": "TriggerModule",
+	"moduleUUID": "00000000-0000-4000-8000-185680215588",
+	"extraModules": [],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "TriggerModule",
+					"UUID": "00000000-0000-4000-8000-185680215588"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "trigger",
+			"call": "trigger",
+			"args": [
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-185680215588",
+					"command": "TRIGGER",
+					"data": {}
+				}
+			],
+			"state": {
+				"label": "TriggerModule",
+				"lock": false
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-185680215588",
+				"command": "SET_STATE",
+				"data": {
+					"label": "TriggerModule",
+					"lock": false
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-185680215588"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "TriggerModule",
+			"lock": false
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "TriggerModule",
+			"lock": false
+		},
+		"sends": []
+	}
+}

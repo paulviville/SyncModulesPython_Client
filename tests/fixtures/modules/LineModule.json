@@ -1,0 +1,151 @@
+{
+	"formatVersion": 1,
+	"name": "LineModule",
+	"type": "LineModule",
+	"moduleUUID": "00000000-0000-4000-8000-083178616736",
+	"extraModules": [],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "LineModule",
+					"UUID": "00000000-0000-4000-8000-083178616736"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "updateLine",
+			"call": "updateLine",
+			"args": [
+				{
+					"origin": [
+						1,
+						2,
+						3
+					],
+					"end": [
+						4,
+						5,
+						6
+					]
+				},
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-083178616736",
+					"command": "UPDATE_LINE",
+					"data": {
+						"line": {
+							"origin": [
+								1,
+								2,
+								3
+							],
+							"end": [
+								4,
+								5,
+								6
+							]
+						}
+					}
+				}
+			],
+			"state": {
+				"label": "LineModule",
+				"lock": false,
+				"line": {
+					"origin": [
+						1,
+						2,
+						3
+					],
+					"end": [
+						4,
+						5,
+						6
+					]
+				}
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-083178616736",
+				"command": "SET_STATE",
+				"data": {
+					"label": "LineModule",
+					"lock": false,
+					"line": {
+						"origin": [
+							1,
+							2,
+							3
+						],
+						"end": [
+							4,
+							5,
+							6
+						]
+					}
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-083178616736"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "LineModule",
+			"lock": false,
+			"line": {
+				"origin": [
+					1,
+					2,
+					3
+				],
+				"end": [
+					4,
+					5,
+					6
+				]
+			}
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "LineModule",
+			"lock": false,
+			"line": {
+				"origin": [
+					1,
+					2,
+					3
+				],
+				"end": [
+					4,
+					5,
+					6
+				]
+			}
+		},
+		"sends": []
+	}
+}

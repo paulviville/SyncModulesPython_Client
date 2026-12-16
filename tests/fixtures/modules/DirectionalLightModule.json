@@ -1,0 +1,267 @@
+{
+	"formatVersion": 1,
+	"name": "DirectionalLightModule",
+	"type": "DirectionalLightModule",
+	"moduleUUID": "00000000-0000-4000-8000-314911427832",
+	"extraModules": [],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "DirectionalLightModule",
+					"UUID": "00000000-0000-4000-8000-314911427832"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "setTarget",
+			"call": "setTarget",
+			"args": [
+				[
+					1,
+					0,
+					0
+				],
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-314911427832",
+					"command": "SET_TARGET",
+					"data": {
+						"target": [
+							1,
+							0,
+							0
+						]
+					}
+				}
+			],
+			"state": {
+				"label": "DirectionalLightModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						0,
+						0,
+						0
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"children": [],
+				"color": [
+					1,
+					1,
+					1
+				],
+				"intensity": 1,
+				"target": [
+					1,
+					0,
+					0
+				]
+			}
+		},
+		{
+			"name": "setIntensity",
+			"call": "setIntensity",
+			"args": [
+				0.5,
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-314911427832",
+					"command": "SET_INTENSITY",
+					"data": {
+						"intensity": 0.5
+					}
+				}
+			],
+			"state": {
+				"label": "DirectionalLightModule",
+				"lock": false,
+				"transform": {
+					"translation": [
+						0,
+						0,
+						0
+					],
+					"rotation": [
+						0,
+						0,
+						0,
+						1
+					],
+					"scale": [
+						1,
+						1,
+						1
+					]
+				},
+				"children": [],
+				"color": [
+					1,
+					1,
+					1
+				],
+				"intensity": 0.5,
+				"target": [
+					1,
+					0,
+					0
+				]
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-314911427832",
+				"command": "SET_STATE",
+				"data": {
+					"label": "DirectionalLightModule",
+					"lock": false,
+					"transform": {
+						"translation": [
+							0,
+							0,
+							0
+						],
+						"rotation": [
+							0,
+							0,
+							0,
+							1
+						],
+						"scale": [
+							1,
+							1,
+							1
+						]
+					},
+					"children": [],
+					"color": [
+						1,
+						1,
+						1
+					],
+					"intensity": 0.5,
+					"target": [
+						1,
+						0,
+						0
+					]
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-314911427832",
+				"command": "REMOVE_CHILDREN",
+				"data": {
+					"children": []
+				}
+			},
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-314911427832"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "DirectionalLightModule",
+			"lock": false,
+			"transform": {
+				"translation": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0,
+					1
+				],
+				"scale": [
+					1,
+					1,
+					1
+				]
+			},
+			"children": [],
+			"color": [
+				1,
+				1,
+				1
+			],
+			"intensity": 0.5,
+			"target": [
+				1,
+				0,
+				0
+			]
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "DirectionalLightModule",
+			"lock": false,
+			"transform": {
+				"translation": [
+					0,
+					0,
+					0
+				],
+				"rotation": [
+					0,
+					0,
+					0,
+					1
+				],
+				"scale": [
+					1,
+					1,
+					1
+				]
+			},
+			"children": [],
+			"color": [
+				1,
+				1,
+				1
+			],
+			"intensity": 0.5,
+			"target": [
+				1,
+				0,
+				0
+			]
+		},
+		"sends": []
+	}
+}

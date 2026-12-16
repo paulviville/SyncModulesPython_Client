@@ -1,0 +1,259 @@
+{
+	"formatVersion": 1,
+	"name": "PointsModule",
+	"type": "PointsModule",
+	"moduleUUID": "00000000-0000-4000-8000-165744454991",
+	"extraModules": [],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "PointsModule",
+					"UUID": "00000000-0000-4000-8000-165744454991"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "addPoints",
+			"call": "addPoints",
+			"args": [
+				[
+					{
+						"UUID": "00000000-0000-4000-8000-000000000910",
+						"position": [
+							1,
+							2,
+							3
+						]
+					},
+					{
+						"UUID": "00000000-0000-4000-8000-000000000911",
+						"position": [
+							4,
+							5,
+							6
+						]
+					}
+				],
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-165744454991",
+					"command": "ADD_POINTS",
+					"data": {
+						"points": [
+							{
+								"UUID": "00000000-0000-4000-8000-000000000910",
+								"position": [
+									1,
+									2,
+									3
+								]
+							},
+							{
+								"UUID": "00000000-0000-4000-8000-000000000911",
+								"position": [
+									4,
+									5,
+									6
+								]
+							}
+						]
+					}
+				}
+			],
+			"state": {
+				"label": "PointsModule",
+				"lock": false,
+				"points": [
+					{
+						"UUID": "00000000-0000-4000-8000-000000000910",
+						"position": [
+							1,
+							2,
+							3
+						]
+					},
+					{
+						"UUID": "00000000-0000-4000-8000-000000000911",
+						"position": [
+							4,
+							5,
+							6
+						]
+					}
+				]
+			}
+		},
+		{
+			"name": "updatePoints",
+			"call": "updatePoints",
+			"args": [
+				[
+					{
+						"UUID": "00000000-0000-4000-8000-000000000910",
+						"position": [
+							7,
+							8,
+							9
+						]
+					}
+				],
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-165744454991",
+					"command": "UPDATE_POINTS",
+					"data": {
+						"points": [
+							{
+								"UUID": "00000000-0000-4000-8000-000000000910",
+								"position": [
+									7,
+									8,
+									9
+								]
+							}
+						]
+					}
+				}
+			],
+			"state": {
+				"label": "PointsModule",
+				"lock": false,
+				"points": [
+					{
+						"UUID": "00000000-0000-4000-8000-000000000910",
+						"position": [
+							7,
+							8,
+							9
+						]
+					},
+					{
+						"UUID": "00000000-0000-4000-8000-000000000911",
+						"position": [
+							4,
+							5,
+							6
+						]
+					}
+				]
+			}
+		},
+		{
+			"name": "removePoints",
+			"call": "removePoints",
+			"args": [
+				[
+					{
+						"UUID": "00000000-0000-4000-8000-000000000911"
+					}
+				],
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-165744454991",
+					"command": "REMOVE_POINTS",
+					"data": {
+						"points": [
+							{
+								"UUID": "00000000-0000-4000-8000-000000000911"
+							}
+						]
+					}
+				}
+			],
+			"state": {
+				"label": "PointsModule",
+				"lock": false,
+				"points": [
+					{
+						"UUID": "00000000-0000-4000-8000-000000000910",
+						"position": [
+							7,
+							8,
+							9
+						]
+					}
+				]
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-165744454991",
+				"command": "SET_STATE",
+				"data": {
+					"label": "PointsModule",
+					"lock": false,
+					"points": [
+						{
+							"UUID": "00000000-0000-4000-8000-000000000910",
+							"position": [
+								7,
+								8,
+								9
+							]
+						}
+					]
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-165744454991"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "PointsModule",
+			"lock": false,
+			"points": [
+				{
+					"UUID": "00000000-0000-4000-8000-000000000910",
+					"position": [
+						7,
+						8,
+						9
+					]
+				}
+			]
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "PointsModule",
+			"lock": false,
+			"points": [
+				{
+					"UUID": "00000000-0000-4000-8000-000000000910",
+					"position": [
+						7,
+						8,
+						9
+					]
+				}
+			]
+		},
+		"sends": []
+	}
+}
