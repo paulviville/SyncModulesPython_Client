@@ -1,0 +1,238 @@
+{
+	"formatVersion": 1,
+	"name": "SelectorModule",
+	"type": "SelectorModule",
+	"moduleUUID": "00000000-0000-4000-8000-427718729547",
+	"extraModules": [],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "SelectorModule",
+					"UUID": "00000000-0000-4000-8000-427718729547"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "addText first",
+			"call": "addText",
+			"args": [
+				"first",
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-427718729547",
+					"command": "ADD_TEXT",
+					"data": {
+						"textLog": {
+							"UUID": "<uuid:0>",
+							"text": "first",
+							"id": "<uuid:1>"
+						}
+					}
+				}
+			],
+			"state": {
+				"label": "SelectorModule",
+				"lock": false,
+				"textLogs": [
+					{
+						"UUID": "<uuid:0>",
+						"text": "first",
+						"id": "<uuid:1>"
+					}
+				],
+				"selected": null
+			}
+		},
+		{
+			"name": "addText second",
+			"call": "addText",
+			"args": [
+				"second",
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-427718729547",
+					"command": "ADD_TEXT",
+					"data": {
+						"textLog": {
+							"UUID": "<uuid:2>",
+							"text": "second",
+							"id": "<uuid:1>"
+						}
+					}
+				}
+			],
+			"state": {
+				"label": "SelectorModule",
+				"lock": false,
+				"textLogs": [
+					{
+						"UUID": "<uuid:0>",
+						"text": "first",
+						"id": "<uuid:1>"
+					},
+					{
+						"UUID": "<uuid:2>",
+						"text": "second",
+						"id": "<uuid:1>"
+					}
+				],
+				"selected": null
+			}
+		},
+		{
+			"name": "select",
+			"call": "select",
+			"args": [
+				"<uuid:2>",
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-427718729547",
+					"command": "SELECT",
+					"data": {
+						"UUID": "<uuid:2>"
+					}
+				}
+			],
+			"state": {
+				"label": "SelectorModule",
+				"lock": false,
+				"textLogs": [
+					{
+						"UUID": "<uuid:0>",
+						"text": "first",
+						"id": "<uuid:1>"
+					},
+					{
+						"UUID": "<uuid:2>",
+						"text": "second",
+						"id": "<uuid:1>"
+					}
+				],
+				"selected": "<uuid:2>"
+			}
+		},
+		{
+			"name": "select null",
+			"call": "select",
+			"args": [
+				null,
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-427718729547",
+					"command": "SELECT",
+					"data": {
+						"UUID": null
+					}
+				}
+			],
+			"state": {
+				"label": "SelectorModule",
+				"lock": false,
+				"textLogs": [
+					{
+						"UUID": "<uuid:0>",
+						"text": "first",
+						"id": "<uuid:1>"
+					},
+					{
+						"UUID": "<uuid:2>",
+						"text": "second",
+						"id": "<uuid:1>"
+					}
+				],
+				"selected": null
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-427718729547",
+				"command": "SET_STATE",
+				"data": {
+					"label": "SelectorModule",
+					"lock": false,
+					"textLogs": [
+						{
+							"UUID": "<uuid:0>",
+							"text": "first",
+							"id": "<uuid:1>"
+						},
+						{
+							"UUID": "<uuid:2>",
+							"text": "second",
+							"id": "<uuid:1>"
+						}
+					],
+					"selected": null
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-427718729547"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "SelectorModule",
+			"lock": false,
+			"textLogs": [
+				{
+					"UUID": "<uuid:0>",
+					"text": "first",
+					"id": "<uuid:1>"
+				},
+				{
+					"UUID": "<uuid:2>",
+					"text": "second",
+					"id": "<uuid:1>"
+				}
+			],
+			"selected": null
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "SelectorModule",
+			"lock": false,
+			"textLogs": [
+				{
+					"UUID": "<uuid:0>",
+					"text": "first",
+					"id": "<uuid:1>"
+				},
+				{
+					"UUID": "<uuid:2>",
+					"text": "second",
+					"id": "<uuid:1>"
+				}
+			],
+			"selected": null
+		},
+		"sends": []
+	}
+}

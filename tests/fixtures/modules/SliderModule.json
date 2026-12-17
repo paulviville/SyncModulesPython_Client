@@ -1,0 +1,157 @@
+{
+	"formatVersion": 1,
+	"name": "SliderModule",
+	"type": "SliderModule",
+	"moduleUUID": "00000000-0000-4000-8000-769085637325",
+	"extraModules": [],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "SliderModule",
+					"UUID": "00000000-0000-4000-8000-769085637325"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "setRange",
+			"call": "setRange",
+			"args": [
+				{
+					"min": -1,
+					"max": 10,
+					"step": 0.5
+				},
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-769085637325",
+					"command": "SET_RANGE",
+					"data": {
+						"min": -1,
+						"max": 10,
+						"step": 0.5
+					}
+				}
+			],
+			"state": {
+				"label": "SliderModule",
+				"lock": false,
+				"value": 0,
+				"min": -1,
+				"max": 10,
+				"step": 0.5
+			}
+		},
+		{
+			"name": "setRange partial",
+			"call": "setRange",
+			"args": [
+				{
+					"max": 20
+				},
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-769085637325",
+					"command": "SET_RANGE",
+					"data": {
+						"min": -1,
+						"max": 20,
+						"step": 0.5
+					}
+				}
+			],
+			"state": {
+				"label": "SliderModule",
+				"lock": false,
+				"value": 0,
+				"min": -1,
+				"max": 20,
+				"step": 0.5
+			}
+		},
+		{
+			"name": "updateValue",
+			"call": "updateValue",
+			"args": [
+				4.5,
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-769085637325",
+					"command": "UPDATE_VALUE",
+					"data": {
+						"value": 4.5
+					}
+				}
+			],
+			"state": {
+				"label": "SliderModule",
+				"lock": false,
+				"value": 4.5,
+				"min": -1,
+				"max": 20,
+				"step": 0.5
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-769085637325",
+				"command": "SET_STATE",
+				"data": {
+					"label": "SliderModule",
+					"lock": false,
+					"value": 4.5,
+					"min": -1,
+					"max": 20,
+					"step": 0.5
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-769085637325"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "SliderModule",
+			"lock": false,
+			"value": 4.5,
+			"min": -1,
+			"max": 20,
+			"step": 0.5
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "SliderModule",
+			"lock": false,
+			"value": 4.5,
+			"min": -1,
+			"max": 20,
+			"step": 0.5
+		},
+		"sends": []
+	}
+}

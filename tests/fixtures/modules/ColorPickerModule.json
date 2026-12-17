@@ -1,0 +1,115 @@
+{
+	"formatVersion": 1,
+	"name": "ColorPickerModule",
+	"type": "ColorPickerModule",
+	"moduleUUID": "00000000-0000-4000-8000-173151506301",
+	"extraModules": [],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "ColorPickerModule",
+					"UUID": "00000000-0000-4000-8000-173151506301"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "setColor",
+			"call": "setColor",
+			"args": [
+				[
+					0,
+					1,
+					0,
+					1
+				],
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-173151506301",
+					"command": "SET_COLOR",
+					"data": {
+						"color": [
+							0,
+							1,
+							0,
+							1
+						]
+					}
+				}
+			],
+			"state": {
+				"label": "ColorPickerModule",
+				"lock": false,
+				"color": [
+					0,
+					1,
+					0,
+					1
+				]
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-173151506301",
+				"command": "SET_STATE",
+				"data": {
+					"label": "ColorPickerModule",
+					"lock": false,
+					"color": [
+						0,
+						1,
+						0,
+						1
+					]
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-173151506301"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "ColorPickerModule",
+			"lock": false,
+			"color": [
+				0,
+				1,
+				0,
+				1
+			]
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "ColorPickerModule",
+			"lock": false,
+			"color": [
+				0,
+				1,
+				0,
+				1
+			]
+		},
+		"sends": []
+	}
+}

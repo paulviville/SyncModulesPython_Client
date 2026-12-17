@@ -1,0 +1,85 @@
+{
+	"formatVersion": 1,
+	"name": "LabelModule",
+	"type": "LabelModule",
+	"moduleUUID": "00000000-0000-4000-8000-853416268384",
+	"extraModules": [],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "LabelModule",
+					"UUID": "00000000-0000-4000-8000-853416268384"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "updateText",
+			"call": "updateText",
+			"args": [
+				"label",
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-853416268384",
+					"command": "UPDATE_TEXT",
+					"data": {
+						"text": "label"
+					}
+				}
+			],
+			"state": {
+				"label": "LabelModule",
+				"lock": false,
+				"text": "label"
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-853416268384",
+				"command": "SET_STATE",
+				"data": {
+					"label": "LabelModule",
+					"lock": false,
+					"text": "label"
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-853416268384"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "LabelModule",
+			"lock": false,
+			"text": "label"
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "LabelModule",
+			"lock": false,
+			"text": "label"
+		},
+		"sends": []
+	}
+}

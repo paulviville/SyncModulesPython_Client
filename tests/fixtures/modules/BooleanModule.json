@@ -1,0 +1,85 @@
+{
+	"formatVersion": 1,
+	"name": "BooleanModule",
+	"type": "BooleanModule",
+	"moduleUUID": "00000000-0000-4000-8000-795247247508",
+	"extraModules": [],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "BooleanModule",
+					"UUID": "00000000-0000-4000-8000-795247247508"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "setValue",
+			"call": "setValue",
+			"args": [
+				true,
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-795247247508",
+					"command": "SET_VALUE",
+					"data": {
+						"value": true
+					}
+				}
+			],
+			"state": {
+				"label": "BooleanModule",
+				"lock": false,
+				"value": true
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-795247247508",
+				"command": "SET_STATE",
+				"data": {
+					"label": "BooleanModule",
+					"lock": false,
+					"value": true
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-795247247508"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "BooleanModule",
+			"lock": false,
+			"value": true
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "BooleanModule",
+			"lock": false,
+			"value": true
+		},
+		"sends": []
+	}
+}

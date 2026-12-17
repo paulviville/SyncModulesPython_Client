@@ -156,6 +156,39 @@ SCENARIOS = {
 	"NoteModule": [
 		( "updateText", lambda m, r: m.updateText( "first\nsecond", True ) ),
 	],
+	"BooleanModule": [
+		( "setValue", lambda m, r: m.setValue( True, True ) ),
+	],
+	"ColorModule": [
+		( "setColor", lambda m, r: m.setColor( [ 1, 0, 0.5, 1 ], True ) ),
+	],
+	"MenuModule": [
+		( "attachModules", lambda m, r: m.attachModules( NODE_UUIDS, True ) ),
+		( "detachModules", lambda m, r: m.detachModules( NODE_UUIDS[ : 1 ], True ) ),
+	],
+	"ToggleModule": [
+		( "setValue", lambda m, r: m.setValue( True, True ) ),
+	],
+	"ButtonModule": [
+		( "trigger", lambda m, r: m.trigger( True ) ),
+	],
+	"TextInputModule": [
+		( "updateText", lambda m, r: m.updateText( "input", True ) ),
+	],
+	"LabelModule": [
+		( "updateText", lambda m, r: m.updateText( "label", True ) ),
+	],
+	"ColorPickerModule": [
+		( "setColor", lambda m, r: m.setColor( [ 0, 1, 0, 1 ], True ) ),
+	],
+	"SliderModule": [
+		( "setRange", lambda m, r: m.setRange( { "min": -1, "max": 10, "step": 0.5 }, True ) ),
+		( "updateValue", lambda m, r: m.updateValue( 4.5, True ) ),
+	],
+	"SelectorModule": [
+		( "addText", lambda m, r: m.addText( "first", True ) ),
+		( "select", lambda m, r: m.select( m.getState( )[ "textLogs" ][ 0 ][ "UUID" ], True ) ),
+	],
 	"AmbientLightModule": [
 		( "setColor", lambda m, r: m.setColor( [ 0.5, 0.25, 1 ], True ) ),
 		( "setIntensity", lambda m, r: m.setIntensity( 2, True ) ),

@@ -1,0 +1,78 @@
+{
+	"formatVersion": 1,
+	"name": "ButtonModule",
+	"type": "ButtonModule",
+	"moduleUUID": "00000000-0000-4000-8000-070106075230",
+	"extraModules": [],
+	"replies": [],
+	"receiverNow": 2000,
+	"add": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "ADD_MODULE",
+				"data": {
+					"type": "ButtonModule",
+					"UUID": "00000000-0000-4000-8000-070106075230"
+				}
+			}
+		]
+	},
+	"steps": [
+		{
+			"name": "trigger",
+			"call": "trigger",
+			"args": [
+				true
+			],
+			"payloads": [
+				{
+					"moduleUUID": "00000000-0000-4000-8000-070106075230",
+					"command": "TRIGGER",
+					"data": {}
+				}
+			],
+			"state": {
+				"label": "ButtonModule",
+				"lock": false
+			}
+		}
+	],
+	"state": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-4000-8000-070106075230",
+				"command": "SET_STATE",
+				"data": {
+					"label": "ButtonModule",
+					"lock": false
+				}
+			}
+		]
+	},
+	"remove": {
+		"payloads": [
+			{
+				"moduleUUID": "00000000-0000-0000-0000-000000000000",
+				"command": "REMOVE_MODULE",
+				"data": {
+					"UUID": "00000000-0000-4000-8000-070106075230"
+				}
+			}
+		]
+	},
+	"receiver": {
+		"state": {
+			"label": "ButtonModule",
+			"lock": false
+		},
+		"sends": []
+	},
+	"lateJoin": {
+		"state": {
+			"label": "ButtonModule",
+			"lock": false
+		},
+		"sends": []
+	}
+}

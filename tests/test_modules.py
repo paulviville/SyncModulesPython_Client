@@ -285,3 +285,66 @@ class AudioTest ( unittest.TestCase ):
 		self.assertEqual( ( module.distanceModel, module.helperVisible, outputs ), ( "inverse", False, [ ] ) )
 		module.setDirectionalCone( { "outerGain": 0.5 } )
 		self.assertEqual( module.cone, { "innerAngle": 360, "outerAngle": 360, "outerGain": 0.5 } )
+
+
+class MenuModulesTest ( unittest.TestCase ):
+	"""
+	Menu modules, BooleanModule and ColorModule, from the Modules.test.js "Menu modules" block.
+	"""
+
+	def testBooleanCoerces ( self ):
+		for type in ( "BooleanModule", "ToggleModule" ):
+			module, _, outputs = createModule( type )
+			module.setValue( 1, True )
+			self.assertIs( module.value, True )
+			inputCommand( module, "SET_VALUE", { } )
+			self.assertIs( module.value, False )
+			self.assertEqual( commandsOf( outputs ), [ "SET_VALUE" ] )
+
+	def testColorMissingComponents ( self ):
+		for type in ( "ColorModule", "ColorPickerModule" ):
+			module, _, _ = createModule( type )
+			module.setColor( [ 0.5 ] )
+			self.assertEqual( module.color, [ 0.5, 0, 0, 0 ] )
+			module.color[ 0 ] = 9
+			self.assertEqual( module.color[ 0 ], 0.5 )
+
+	def testMenuAttachDetach ( self ):
+		module, _, outputs = createModule( "MenuModule" )
+		a, b, c = "a", "b", "c"
+		module.attachModules( [ a, b, a, module.UUID ], True )
+		module.attachModules( [ b ], True )
+		module.detachModules( [ c ], True )
+		module.detachModules( [ a ], True )
+		self.assertEqual( module.modules, [ b ] )
+		self.assertEqual( [ ( p[ "command" ], p[ "data" ] ) for p in outputs ],
+			[ ( "ATTACH_MODULES", { "UUIDs": [ a, b ] } ), ( "DETACH_MODULES", { "UUIDs": [ a ] } ) ] )
+
+	def testMenuSetStateReplaces ( self ):
+		module, _, outputs = createModule( "MenuModule" )
+		module.attachModules( [ "a", "b" ] )
+		module.setState( { "modules": [ "c", "a" ] } )
+		self.assertEqual( module.modules, [ "c", "a" ] )
+		inputCommand( module, "ATTACH_MODULES", { "UUIDs": [ "b" ] } )
+		inputCommand( module, "DETACH_MODULES", { "UUIDs": [ "c" ] } )
+		self.assertEqual( ( module.modules, outputs ), ( [ "a", "b" ], [ ] ) )
+
+	def testSliderPartialRange ( self ):
+		module, _, _ = createModule( "SliderModule" )
+		module.setRange( { "max": 10 } )
+		module.updateValue( 20 )
+		copy, _, _ = createModule( "SliderModule" )
+		copy.setState( json.loads( toJSON( module.getState( ) ) ) )
+		self.assertEqual( ( copy.min, copy.max, copy.step, copy.value ), ( 0, 10, 0, 20 ) )
+
+	def testSelector ( self ):
+		module, _, _ = createModule( "SelectorModule" )
+		self.assertIsNone( module.selected )
+		module.select( "option" )
+		inputCommand( module, "SELECT", { } )
+		self.assertIsNone( module.selected )
+		module.addText( "a" )
+		module.select( "option" )
+		copy, _, _ = createModule( "SelectorModule" )
+		copy.setState( json.loads( toJSON( module.getState( ) ) ) )
+		self.assertEqual( ( copy.selected, len( copy.getState( )[ "textLogs" ] ) ), ( "option", 1 ) )
